@@ -12241,7 +12241,7 @@ http://localhost/ch/941582_
 http://localhost/ch/941581_
 #EXTINF:-1 tvg-id="FR\u2503 DAZEN EVENT 10 HD" tvg-name="FR\u2503 DAZEN EVENT 10 HD" tvg-logo="https://github.iofr%5Cu2503%20dazen%20event%2010%20hd.png" group-title="Portal_3",FR\u2503 DAZEN EVENT 10 HD
 http://localhost/ch/941580_
-#EXTINF:-1 tvg-id="D+ FR 01|  L'\u00c9quipe du soir (2026-12-08 21:50:00)" tvg-name="D+ FR 01|  L'\u00c9quipe du soir (2026-12-08 21:50:00)" tvg-logo="https://github.iod%2B%20fr%2001%7C%20%20l%27%5Cu00c9quipe%20du%20soir%20%282026-12-08%2021%3A50%3A00%29.png" group-title="Portal_3",D+ FR 01|  L'\u00c9quipe du soir (2026-12-08 21:50:00)
+#EXTINF:-1 tvg-id="D+ FR 01|  L'\u00c9quipe du soir (2026-12-10 22:00:00)" tvg-name="D+ FR 01|  L'\u00c9quipe du soir (2026-12-10 22:00:00)" tvg-logo="https://github.iod%2B%20fr%2001%7C%20%20l%27%5Cu00c9quipe%20du%20soir%20%282026-12-10%2022%3A00%3A00%29.png" group-title="Portal_3",D+ FR 01|  L'\u00c9quipe du soir (2026-12-10 22:00:00)
 http://localhost/ch/1987629_
 #EXTINF:-1 tvg-id="D+ FR 02|  NCAA Swimming & Diving - Georgia Fall Invitational (Diving Prelims) (2026-11-21 16:20:00)" tvg-name="D+ FR 02|  NCAA Swimming & Diving - Georgia Fall Invitational (Diving Prelims) (2026-11-21 16:20:00)" tvg-logo="https://github.iod%2B%20fr%2002%7C%20%20ncaa%20swimming%20%26%20diving%20-%20georgia%20fall%20invitational%20%28diving%20prelims%29%20%282026-11-21%2016%3A20%3A00%29.png" group-title="Portal_3",D+ FR 02|  NCAA Swimming & Diving - Georgia Fall Invitational (Diving Prelims) (2026-11-21 16:20:00)
 http://localhost/ch/1987630_
@@ -30749,8 +30749,6 @@ http://localhost/ch/1724380_
 http://localhost/ch/1724381_
 #EXTINF:-1 tvg-id="PL\u2503 XTREME TV HD" tvg-name="PL\u2503 XTREME TV HD" tvg-logo="https://github.iopl%5Cu2503%20xtreme%20tv%20hd.png" group-title="Portal_3",PL\u2503 XTREME TV HD
 http://localhost/ch/1724382_
-#EXTINF:-1 tvg-id="PL\u2503 REMONTY TV HD" tvg-name="PL\u2503 REMONTY TV HD" tvg-logo="https://github.iopl%5Cu2503%20remonty%20tv%20hd.png" group-title="Portal_3",PL\u2503 REMONTY TV HD
-http://localhost/ch/1724383_
 #EXTINF:-1 tvg-id="PL\u2503 TLC HD" tvg-name="PL\u2503 TLC HD" tvg-logo="https://github.iopl%5Cu2503%20tlc%20hd.png" group-title="Portal_3",PL\u2503 TLC HD
 http://localhost/ch/1724384_
 #EXTINF:-1 tvg-id="PL\u2503 SUPER POLSAT FHD" tvg-name="PL\u2503 SUPER POLSAT FHD" tvg-logo="https://github.iopl%5Cu2503%20super%20polsat%20fhd.png" group-title="Portal_3",PL\u2503 SUPER POLSAT FHD
@@ -30795,8 +30793,6 @@ http://localhost/ch/1724397_
 http://localhost/ch/1724398_
 #EXTINF:-1 tvg-id="PL\u2503 METRO HD" tvg-name="PL\u2503 METRO HD" tvg-logo="https://github.iopl%5Cu2503%20metro%20hd.png" group-title="Portal_3",PL\u2503 METRO HD
 http://localhost/ch/1724389_
-#EXTINF:-1 tvg-id="PL\u2503 EWTN POLSKA HD" tvg-name="PL\u2503 EWTN POLSKA HD" tvg-logo="https://github.iopl%5Cu2503%20ewtn%20polska%20hd.png" group-title="Portal_3",PL\u2503 EWTN POLSKA HD
-http://localhost/ch/1724399_
 #EXTINF:-1 tvg-id="PL\u2503 CTV - DLA CIEBIE HD" tvg-name="PL\u2503 CTV - DLA CIEBIE HD" tvg-logo="https://github.iopl%5Cu2503%20ctv%20-%20dla%20ciebie%20hd.png" group-title="Portal_3",PL\u2503 CTV - DLA CIEBIE HD
 http://localhost/ch/1724400_
 #EXTINF:-1 tvg-id="PL\u2503 TVN 24 FHD" tvg-name="PL\u2503 TVN 24 FHD" tvg-logo="https://github.iopl%5Cu2503%20tvn%2024%20fhd.png" group-title="Portal_3",PL\u2503 TVN 24 FHD
@@ -30833,18 +30829,12 @@ http://localhost/ch/227276_
 http://localhost/ch/1563289_
 #EXTINF:-1 tvg-id="PL\u2503 ECHO 24 HD" tvg-name="PL\u2503 ECHO 24 HD" tvg-logo="https://github.iopl%5Cu2503%20echo%2024%20hd.png" group-title="Portal_3",PL\u2503 ECHO 24 HD
 http://localhost/ch/1724402_
-#EXTINF:-1 tvg-id="PL\u2503 SUPER EXPRESS TV HD" tvg-name="PL\u2503 SUPER EXPRESS TV HD" tvg-logo="https://github.iopl%5Cu2503%20super%20express%20tv%20hd.png" group-title="Portal_3",PL\u2503 SUPER EXPRESS TV HD
-http://localhost/ch/1724403_
 #EXTINF:-1 tvg-id="PL\u2503 NEWS 24 HD" tvg-name="PL\u2503 NEWS 24 HD" tvg-logo="https://github.iopl%5Cu2503%20news%2024%20hd.png" group-title="Portal_3",PL\u2503 NEWS 24 HD
 http://localhost/ch/1724404_
 #EXTINF:-1 tvg-id="PL\u2503 BIZNES 24 HD" tvg-name="PL\u2503 BIZNES 24 HD" tvg-logo="https://github.iopl%5Cu2503%20biznes%2024%20hd.png" group-title="Portal_3",PL\u2503 BIZNES 24 HD
 http://localhost/ch/1724405_
 #EXTINF:-1 tvg-id="PL\u2503 TV BIZNESOWA HD" tvg-name="PL\u2503 TV BIZNESOWA HD" tvg-logo="https://github.iopl%5Cu2503%20tv%20biznesowa%20hd.png" group-title="Portal_3",PL\u2503 TV BIZNESOWA HD
 http://localhost/ch/1724406_
-#EXTINF:-1 tvg-id="PL\u2503 SEJM RP HD" tvg-name="PL\u2503 SEJM RP HD" tvg-logo="https://github.iopl%5Cu2503%20sejm%20rp%20hd.png" group-title="Portal_3",PL\u2503 SEJM RP HD
-http://localhost/ch/1724407_
-#EXTINF:-1 tvg-id="PL\u2503 TVP PARLAMENT - SENAT HD" tvg-name="PL\u2503 TVP PARLAMENT - SENAT HD" tvg-logo="https://github.iopl%5Cu2503%20tvp%20parlament%20-%20senat%20hd.png" group-title="Portal_3",PL\u2503 TVP PARLAMENT - SENAT HD
-http://localhost/ch/1724408_
 #EXTINF:-1 tvg-id="PL\u2503 CANAL+ PREMIUM FHD" tvg-name="PL\u2503 CANAL+ PREMIUM FHD" tvg-logo="https://github.iopl%5Cu2503%20canal%2B%20premium%20fhd.png" group-title="Portal_3",PL\u2503 CANAL+ PREMIUM FHD
 http://localhost/ch/1728810_
 #EXTINF:-1 tvg-id="PL\u2503 CANAL+ PREMIUM HD" tvg-name="PL\u2503 CANAL+ PREMIUM HD" tvg-logo="https://github.iopl%5Cu2503%20canal%2B%20premium%20hd.png" group-title="Portal_3",PL\u2503 CANAL+ PREMIUM HD
@@ -30967,12 +30957,8 @@ http://localhost/ch/1728866_
 http://localhost/ch/1728867_
 #EXTINF:-1 tvg-id="PL\u2503 ROMANCE TV FHD" tvg-name="PL\u2503 ROMANCE TV FHD" tvg-logo="https://github.iopl%5Cu2503%20romance%20tv%20fhd.png" group-title="Portal_3",PL\u2503 ROMANCE TV FHD
 http://localhost/ch/1728874_
-#EXTINF:-1 tvg-id="PL\u2503 TOP MOVIES POLSKA FHD" tvg-name="PL\u2503 TOP MOVIES POLSKA FHD" tvg-logo="https://github.iopl%5Cu2503%20top%20movies%20polska%20fhd.png" group-title="Portal_3",PL\u2503 TOP MOVIES POLSKA FHD
-http://localhost/ch/1728877_
 #EXTINF:-1 tvg-id="PL\u2503 TVP SERIALE FHD" tvg-name="PL\u2503 TVP SERIALE FHD" tvg-logo="https://github.iopl%5Cu2503%20tvp%20seriale%20fhd.png" group-title="Portal_3",PL\u2503 TVP SERIALE FHD
 http://localhost/ch/1728869_
-#EXTINF:-1 tvg-id="PL\u2503 VIDOCTV FHD" tvg-name="PL\u2503 VIDOCTV FHD" tvg-logo="https://github.iopl%5Cu2503%20vidoctv%20fhd.png" group-title="Portal_3",PL\u2503 VIDOCTV FHD
-http://localhost/ch/1728876_
 #EXTINF:-1 tvg-id="PL\u2503 BOLLYWOOD FHD" tvg-name="PL\u2503 BOLLYWOOD FHD" tvg-logo="https://github.iopl%5Cu2503%20bollywood%20fhd.png" group-title="Portal_3",PL\u2503 BOLLYWOOD FHD
 http://localhost/ch/1728873_
 #EXTINF:-1 tvg-id="PL\u2503 FILMAX FHD" tvg-name="PL\u2503 FILMAX FHD" tvg-logo="https://github.iopl%5Cu2503%20filmax%20fhd.png" group-title="Portal_3",PL\u2503 FILMAX FHD
@@ -30985,12 +30971,6 @@ http://localhost/ch/1728883_
 http://localhost/ch/1728884_
 #EXTINF:-1 tvg-id="PL\u2503 POLSAT VOD 208" tvg-name="PL\u2503 POLSAT VOD 208" tvg-logo="https://github.iopl%5Cu2503%20polsat%20vod%20208.png" group-title="Portal_3",PL\u2503 POLSAT VOD 208
 http://localhost/ch/1728885_
-#EXTINF:-1 tvg-id="PL\u2503 POLSAT VOD 206 - MROCZNY DOM FHD" tvg-name="PL\u2503 POLSAT VOD 206 - MROCZNY DOM FHD" tvg-logo="https://github.iopl%5Cu2503%20polsat%20vod%20206%20-%20mroczny%20dom%20fhd.png" group-title="Portal_3",PL\u2503 POLSAT VOD 206 - MROCZNY DOM FHD
-http://localhost/ch/1728886_
-#EXTINF:-1 tvg-id="PL\u2503 BJGTJME DARMOWE FILMY FHD" tvg-name="PL\u2503 BJGTJME DARMOWE FILMY FHD" tvg-logo="https://github.iopl%5Cu2503%20bjgtjme%20darmowe%20filmy%20fhd.png" group-title="Portal_3",PL\u2503 BJGTJME DARMOWE FILMY FHD
-http://localhost/ch/1728879_
-#EXTINF:-1 tvg-id="PL\u2503 GRJNGO WESTERNY FHD" tvg-name="PL\u2503 GRJNGO WESTERNY FHD" tvg-logo="https://github.iopl%5Cu2503%20grjngo%20westerny%20fhd.png" group-title="Portal_3",PL\u2503 GRJNGO WESTERNY FHD
-http://localhost/ch/1728878_
 #EXTINF:-1 tvg-id="PL\u2503 KAPITAN BOMBA FHD" tvg-name="PL\u2503 KAPITAN BOMBA FHD" tvg-logo="https://github.iopl%5Cu2503%20kapitan%20bomba%20fhd.png" group-title="Portal_3",PL\u2503 KAPITAN BOMBA FHD
 http://localhost/ch/1728880_
 #EXTINF:-1 tvg-id="PL\u2503 PORUCZNIK KABURA TV FHD" tvg-name="PL\u2503 PORUCZNIK KABURA TV FHD" tvg-logo="https://github.iopl%5Cu2503%20porucznik%20kabura%20tv%20fhd.png" group-title="Portal_3",PL\u2503 PORUCZNIK KABURA TV FHD
@@ -31065,10 +31045,6 @@ http://localhost/ch/1728921_
 http://localhost/ch/1728928_
 #EXTINF:-1 tvg-id="PL\u2503 FOKUS TV FHD" tvg-name="PL\u2503 FOKUS TV FHD" tvg-logo="https://github.iopl%5Cu2503%20fokus%20tv%20fhd.png" group-title="Portal_3",PL\u2503 FOKUS TV FHD
 http://localhost/ch/1728927_
-#EXTINF:-1 tvg-id="PL\u2503 MOCONOMY FHD" tvg-name="PL\u2503 MOCONOMY FHD" tvg-logo="https://github.iopl%5Cu2503%20moconomy%20fhd.png" group-title="Portal_3",PL\u2503 MOCONOMY FHD
-http://localhost/ch/1728930_
-#EXTINF:-1 tvg-id="PL\u2503 ROYAL WORLD TV FHD" tvg-name="PL\u2503 ROYAL WORLD TV FHD" tvg-logo="https://github.iopl%5Cu2503%20royal%20world%20tv%20fhd.png" group-title="Portal_3",PL\u2503 ROYAL WORLD TV FHD
-http://localhost/ch/1728932_
 #EXTINF:-1 tvg-id="PL\u2503 STUDIOMED TV FHD" tvg-name="PL\u2503 STUDIOMED TV FHD" tvg-logo="https://github.iopl%5Cu2503%20studiomed%20tv%20fhd.png" group-title="Portal_3",PL\u2503 STUDIOMED TV FHD
 http://localhost/ch/1728931_
 #EXTINF:-1 tvg-id="PL\u2503 TRAVEL CHANNEL FHD" tvg-name="PL\u2503 TRAVEL CHANNEL FHD" tvg-logo="https://github.iopl%5Cu2503%20travel%20channel%20fhd.png" group-title="Portal_3",PL\u2503 TRAVEL CHANNEL FHD
@@ -31097,8 +31073,6 @@ http://localhost/ch/1728943_
 http://localhost/ch/1728947_
 #EXTINF:-1 tvg-id="PL\u2503 BABY TV FHD" tvg-name="PL\u2503 BABY TV FHD" tvg-logo="https://github.iopl%5Cu2503%20baby%20tv%20fhd.png" group-title="Portal_3",PL\u2503 BABY TV FHD
 http://localhost/ch/1728953_
-#EXTINF:-1 tvg-id="PL\u2503 BABY TV PL FHD" tvg-name="PL\u2503 BABY TV PL FHD" tvg-logo="https://github.iopl%5Cu2503%20baby%20tv%20pl%20fhd.png" group-title="Portal_3",PL\u2503 BABY TV PL FHD
-http://localhost/ch/1728954_
 #EXTINF:-1 tvg-id="PL\u2503 BBC CBEEBIES FHD" tvg-name="PL\u2503 BBC CBEEBIES FHD" tvg-logo="https://github.iopl%5Cu2503%20bbc%20cbeebies%20fhd.png" group-title="Portal_3",PL\u2503 BBC CBEEBIES FHD
 http://localhost/ch/1728940_
 #EXTINF:-1 tvg-id="PL\u2503 TELETOON+ FHD" tvg-name="PL\u2503 TELETOON+ FHD" tvg-logo="https://github.iopl%5Cu2503%20teletoon%2B%20fhd.png" group-title="Portal_3",PL\u2503 TELETOON+ FHD
@@ -31109,14 +31083,10 @@ http://localhost/ch/1728961_
 http://localhost/ch/1728963_
 #EXTINF:-1 tvg-id="PL\u2503 ALFA TVP FHD" tvg-name="PL\u2503 ALFA TVP FHD" tvg-logo="https://github.iopl%5Cu2503%20alfa%20tvp%20fhd.png" group-title="Portal_3",PL\u2503 ALFA TVP FHD
 http://localhost/ch/1728957_
-#EXTINF:-1 tvg-id="PL\u2503 BOBASY TV FHD" tvg-name="PL\u2503 BOBASY TV FHD" tvg-logo="https://github.iopl%5Cu2503%20bobasy%20tv%20fhd.png" group-title="Portal_3",PL\u2503 BOBASY TV FHD
-http://localhost/ch/1728965_
 #EXTINF:-1 tvg-id="PL\u2503 DA VINCI FHD" tvg-name="PL\u2503 DA VINCI FHD" tvg-logo="https://github.iopl%5Cu2503%20da%20vinci%20fhd.png" group-title="Portal_3",PL\u2503 DA VINCI FHD
 http://localhost/ch/1728958_
 #EXTINF:-1 tvg-id="PL\u2503 DUCK TV FHD" tvg-name="PL\u2503 DUCK TV FHD" tvg-logo="https://github.iopl%5Cu2503%20duck%20tv%20fhd.png" group-title="Portal_3",PL\u2503 DUCK TV FHD
 http://localhost/ch/1728959_
-#EXTINF:-1 tvg-id="PL\u2503 DUCK TV PLUS FHD" tvg-name="PL\u2503 DUCK TV PLUS FHD" tvg-logo="https://github.iopl%5Cu2503%20duck%20tv%20plus%20fhd.png" group-title="Portal_3",PL\u2503 DUCK TV PLUS FHD
-http://localhost/ch/1728960_
 #EXTINF:-1 tvg-id="PL\u2503 MINIMINI+ FHD" tvg-name="PL\u2503 MINIMINI+ FHD" tvg-logo="https://github.iopl%5Cu2503%20minimini%2B%20fhd.png" group-title="Portal_3",PL\u2503 MINIMINI+ FHD
 http://localhost/ch/1728942_
 #EXTINF:-1 tvg-id="PL\u2503 POLSAT JIMJAM FHD" tvg-name="PL\u2503 POLSAT JIMJAM FHD" tvg-logo="https://github.iopl%5Cu2503%20polsat%20jimjam%20fhd.png" group-title="Portal_3",PL\u2503 POLSAT JIMJAM FHD
@@ -31249,8 +31219,6 @@ http://localhost/ch/1729189_
 http://localhost/ch/1729192_
 #EXTINF:-1 tvg-id="PL\u2503 SPORT KLUB HD" tvg-name="PL\u2503 SPORT KLUB HD" tvg-logo="https://github.iopl%5Cu2503%20sport%20klub%20hd.png" group-title="Portal_3",PL\u2503 SPORT KLUB HD
 http://localhost/ch/1729193_
-#EXTINF:-1 tvg-id="PL\u2503 FIGHTKLUB FHD" tvg-name="PL\u2503 FIGHTKLUB FHD" tvg-logo="https://github.iopl%5Cu2503%20fightklub%20fhd.png" group-title="Portal_3",PL\u2503 FIGHTKLUB FHD
-http://localhost/ch/1729198_
 #EXTINF:-1 tvg-id="PL\u2503 FIGHTKLUB HD" tvg-name="PL\u2503 FIGHTKLUB HD" tvg-logo="https://github.iopl%5Cu2503%20fightklub%20hd.png" group-title="Portal_3",PL\u2503 FIGHTKLUB HD
 http://localhost/ch/1729199_
 #EXTINF:-1 tvg-id="PL\u2503 FIGHTBOX FHD" tvg-name="PL\u2503 FIGHTBOX FHD" tvg-logo="https://github.iopl%5Cu2503%20fightbox%20fhd.png" group-title="Portal_3",PL\u2503 FIGHTBOX FHD
@@ -31269,8 +31237,6 @@ http://localhost/ch/1729195_
 http://localhost/ch/1729205_
 #EXTINF:-1 tvg-id="PL\u2503 GAMETOON FHD" tvg-name="PL\u2503 GAMETOON FHD" tvg-logo="https://github.iopl%5Cu2503%20gametoon%20fhd.png" group-title="Portal_3",PL\u2503 GAMETOON FHD
 http://localhost/ch/1729202_
-#EXTINF:-1 tvg-id="PL\u2503 E-SPORT FHD" tvg-name="PL\u2503 E-SPORT FHD" tvg-logo="https://github.iopl%5Cu2503%20e-sport%20fhd.png" group-title="Portal_3",PL\u2503 E-SPORT FHD
-http://localhost/ch/1729203_
 #EXTINF:-1 tvg-id="PL\u2503 X-SPORT FHD" tvg-name="PL\u2503 X-SPORT FHD" tvg-logo="https://github.iopl%5Cu2503%20x-sport%20fhd.png" group-title="Portal_3",PL\u2503 X-SPORT FHD
 http://localhost/ch/1729204_
 #EXTINF:-1 tvg-id="PL\u2503 ELEVEN SPORTS 1 FHD" tvg-name="PL\u2503 ELEVEN SPORTS 1 FHD" tvg-logo="https://github.iopl%5Cu2503%20eleven%20sports%201%20fhd.png" group-title="Portal_3",PL\u2503 ELEVEN SPORTS 1 FHD
@@ -31297,64 +31263,8 @@ http://localhost/ch/1729230_
 http://localhost/ch/1729231_
 #EXTINF:-1 tvg-id="PL\u2503 ELEVEN SPORTS 4" tvg-name="PL\u2503 ELEVEN SPORTS 4" tvg-logo="https://github.iopl%5Cu2503%20eleven%20sports%204.png" group-title="Portal_3",PL\u2503 ELEVEN SPORTS 4
 http://localhost/ch/1729232_
-#EXTINF:-1 tvg-id="PL\u2503 TVN BRZYDULA" tvg-name="PL\u2503 TVN BRZYDULA" tvg-logo="https://github.iopl%5Cu2503%20tvn%20brzydula.png" group-title="Portal_3",PL\u2503 TVN BRZYDULA
-http://localhost/ch/1729249_
-#EXTINF:-1 tvg-id="PL\u2503 TVN CZAS NA \u015aLUB" tvg-name="PL\u2503 TVN CZAS NA \u015aLUB" tvg-logo="https://github.iopl%5Cu2503%20tvn%20czas%20na%20%5Cu015alub.png" group-title="Portal_3",PL\u2503 TVN CZAS NA \u015aLUB
-http://localhost/ch/1729248_
-#EXTINF:-1 tvg-id="PL\u2503 TVN KULINARNE PODR\u00d3ZE" tvg-name="PL\u2503 TVN KULINARNE PODR\u00d3ZE" tvg-logo="https://github.iopl%5Cu2503%20tvn%20kulinarne%20podr%5Cu00d3ze.png" group-title="Portal_3",PL\u2503 TVN KULINARNE PODR\u00d3ZE
-http://localhost/ch/1729251_
-#EXTINF:-1 tvg-id="PL\u2503 TVN KULTOWE SERIALE" tvg-name="PL\u2503 TVN KULTOWE SERIALE" tvg-logo="https://github.iopl%5Cu2503%20tvn%20kultowe%20seriale.png" group-title="Portal_3",PL\u2503 TVN KULTOWE SERIALE
-http://localhost/ch/1729252_
-#EXTINF:-1 tvg-id="PL\u2503 TVN MAM TALENT" tvg-name="PL\u2503 TVN MAM TALENT" tvg-logo="https://github.iopl%5Cu2503%20tvn%20mam%20talent.png" group-title="Portal_3",PL\u2503 TVN MAM TALENT
-http://localhost/ch/1729250_
-#EXTINF:-1 tvg-id="PL\u2503 TVN MILIONERZY" tvg-name="PL\u2503 TVN MILIONERZY" tvg-logo="https://github.iopl%5Cu2503%20tvn%20milionerzy.png" group-title="Portal_3",PL\u2503 TVN MILIONERZY
-http://localhost/ch/1729253_
-#EXTINF:-1 tvg-id="PL\u2503 TVN MOMENTY PRAWDY" tvg-name="PL\u2503 TVN MOMENTY PRAWDY" tvg-logo="https://github.iopl%5Cu2503%20tvn%20momenty%20prawdy.png" group-title="Portal_3",PL\u2503 TVN MOMENTY PRAWDY
-http://localhost/ch/1729254_
-#EXTINF:-1 tvg-id="PL\u2503 TVN MOTO" tvg-name="PL\u2503 TVN MOTO" tvg-logo="https://github.iopl%5Cu2503%20tvn%20moto.png" group-title="Portal_3",PL\u2503 TVN MOTO
-http://localhost/ch/1729255_
-#EXTINF:-1 tvg-id="PL\u2503 TVN PATROL" tvg-name="PL\u2503 TVN PATROL" tvg-logo="https://github.iopl%5Cu2503%20tvn%20patrol.png" group-title="Portal_3",PL\u2503 TVN PATROL
-http://localhost/ch/1729256_
-#EXTINF:-1 tvg-id="PL\u2503 TVN PORA NA SHOW" tvg-name="PL\u2503 TVN PORA NA SHOW" tvg-logo="https://github.iopl%5Cu2503%20tvn%20pora%20na%20show.png" group-title="Portal_3",PL\u2503 TVN PORA NA SHOW
-http://localhost/ch/1729257_
-#EXTINF:-1 tvg-id="PL\u2503 TVN PRAWO I ZYCIE" tvg-name="PL\u2503 TVN PRAWO I ZYCIE" tvg-logo="https://github.iopl%5Cu2503%20tvn%20prawo%20i%20zycie.png" group-title="Portal_3",PL\u2503 TVN PRAWO I ZYCIE
-http://localhost/ch/1729258_
-#EXTINF:-1 tvg-id="PL\u2503 TVN RAJSKA MILOSC" tvg-name="PL\u2503 TVN RAJSKA MILOSC" tvg-logo="https://github.iopl%5Cu2503%20tvn%20rajska%20milosc.png" group-title="Portal_3",PL\u2503 TVN RAJSKA MILOSC
-http://localhost/ch/1729259_
-#EXTINF:-1 tvg-id="PL\u2503 TVN REWOLUCJE W KUCHNI" tvg-name="PL\u2503 TVN REWOLUCJE W KUCHNI" tvg-logo="https://github.iopl%5Cu2503%20tvn%20rewolucje%20w%20kuchni.png" group-title="Portal_3",PL\u2503 TVN REWOLUCJE W KUCHNI
-http://localhost/ch/1729260_
-#EXTINF:-1 tvg-id="PL\u2503 TVN SERIALE O KOBIETACH" tvg-name="PL\u2503 TVN SERIALE O KOBIETACH" tvg-logo="https://github.iopl%5Cu2503%20tvn%20seriale%20o%20kobietach.png" group-title="Portal_3",PL\u2503 TVN SERIALE O KOBIETACH
-http://localhost/ch/1729261_
-#EXTINF:-1 tvg-id="PL\u2503 TVN SZKOLA ZYCIA" tvg-name="PL\u2503 TVN SZKOLA ZYCIA" tvg-logo="https://github.iopl%5Cu2503%20tvn%20szkola%20zycia.png" group-title="Portal_3",PL\u2503 TVN SZKOLA ZYCIA
-http://localhost/ch/1729262_
-#EXTINF:-1 tvg-id="PL\u2503 TVN SZPITALNE HISTORIE" tvg-name="PL\u2503 TVN SZPITALNE HISTORIE" tvg-logo="https://github.iopl%5Cu2503%20tvn%20szpitalne%20historie.png" group-title="Portal_3",PL\u2503 TVN SZPITALNE HISTORIE
-http://localhost/ch/1729263_
-#EXTINF:-1 tvg-id="PL\u2503 TVN TALK SHOW" tvg-name="PL\u2503 TVN TALK SHOW" tvg-logo="https://github.iopl%5Cu2503%20tvn%20talk%20show.png" group-title="Portal_3",PL\u2503 TVN TALK SHOW
-http://localhost/ch/1729264_
-#EXTINF:-1 tvg-id="PL\u2503 TVN TELENOWELE" tvg-name="PL\u2503 TVN TELENOWELE" tvg-logo="https://github.iopl%5Cu2503%20tvn%20telenowele.png" group-title="Portal_3",PL\u2503 TVN TELENOWELE
-http://localhost/ch/1729265_
-#EXTINF:-1 tvg-id="PL\u2503 TVN USTERKA" tvg-name="PL\u2503 TVN USTERKA" tvg-logo="https://github.iopl%5Cu2503%20tvn%20usterka.png" group-title="Portal_3",PL\u2503 TVN USTERKA
-http://localhost/ch/1729266_
-#EXTINF:-1 tvg-id="PL\u2503 TVN W DOMU" tvg-name="PL\u2503 TVN W DOMU" tvg-logo="https://github.iopl%5Cu2503%20tvn%20w%20domu.png" group-title="Portal_3",PL\u2503 TVN W DOMU
-http://localhost/ch/1729267_
-#EXTINF:-1 tvg-id="PL\u2503 TVN ZYCIE JAK W BAJCE" tvg-name="PL\u2503 TVN ZYCIE JAK W BAJCE" tvg-logo="https://github.iopl%5Cu2503%20tvn%20zycie%20jak%20w%20bajce.png" group-title="Portal_3",PL\u2503 TVN ZYCIE JAK W BAJCE
-http://localhost/ch/1729268_
-#EXTINF:-1 tvg-id="PL\u2503 TVP FAST BARWY SZCZ\u0118\u015aCIA" tvg-name="PL\u2503 TVP FAST BARWY SZCZ\u0118\u015aCIA" tvg-logo="https://github.iopl%5Cu2503%20tvp%20fast%20barwy%20szcz%5Cu0118%5Cu015acia.png" group-title="Portal_3",PL\u2503 TVP FAST BARWY SZCZ\u0118\u015aCIA
-http://localhost/ch/1729281_
-#EXTINF:-1 tvg-id="PL\u2503 TVP FAST KLAN" tvg-name="PL\u2503 TVP FAST KLAN" tvg-logo="https://github.iopl%5Cu2503%20tvp%20fast%20klan.png" group-title="Portal_3",PL\u2503 TVP FAST KLAN
-http://localhost/ch/1729282_
-#EXTINF:-1 tvg-id="PL\u2503 TVP FAST KRYMINA\u0141Y" tvg-name="PL\u2503 TVP FAST KRYMINA\u0141Y" tvg-logo="https://github.iopl%5Cu2503%20tvp%20fast%20krymina%5Cu0141y.png" group-title="Portal_3",PL\u2503 TVP FAST KRYMINA\u0141Y
-http://localhost/ch/1729283_
-#EXTINF:-1 tvg-id="PL\u2503 TVP FAST MI\u0141O\u015a\u0106" tvg-name="PL\u2503 TVP FAST MI\u0141O\u015a\u0106" tvg-logo="https://github.iopl%5Cu2503%20tvp%20fast%20mi%5Cu0141o%5Cu015a%5Cu0106.png" group-title="Portal_3",PL\u2503 TVP FAST MI\u0141O\u015a\u0106
-http://localhost/ch/1729284_
-#EXTINF:-1 tvg-id="PL\u2503 TVP FAST NA DOBRE I NA ZLE" tvg-name="PL\u2503 TVP FAST NA DOBRE I NA ZLE" tvg-logo="https://github.iopl%5Cu2503%20tvp%20fast%20na%20dobre%20i%20na%20zle.png" group-title="Portal_3",PL\u2503 TVP FAST NA DOBRE I NA ZLE
-http://localhost/ch/1729280_
 #EXTINF:-1 tvg-id="PL\u2503 MTV POLSKA" tvg-name="PL\u2503 MTV POLSKA" tvg-logo="https://github.iopl%5Cu2503%20mtv%20polska.png" group-title="Portal_3",PL\u2503 MTV POLSKA
 http://localhost/ch/1729285_
-#EXTINF:-1 tvg-id="PL\u2503 VIVA RUSSIA" tvg-name="PL\u2503 VIVA RUSSIA" tvg-logo="https://github.iopl%5Cu2503%20viva%20russia.png" group-title="Portal_3",PL\u2503 VIVA RUSSIA
-http://localhost/ch/1729335_
-#EXTINF:-1 tvg-id="PL\u2503 MUSIC BOX" tvg-name="PL\u2503 MUSIC BOX" tvg-logo="https://github.iopl%5Cu2503%20music%20box.png" group-title="Portal_3",PL\u2503 MUSIC BOX
-http://localhost/ch/1729288_
 #EXTINF:-1 tvg-id="PL\u2503 MUSIC BOX CLASSIC" tvg-name="PL\u2503 MUSIC BOX CLASSIC" tvg-logo="https://github.iopl%5Cu2503%20music%20box%20classic.png" group-title="Portal_3",PL\u2503 MUSIC BOX CLASSIC
 http://localhost/ch/1729289_
 #EXTINF:-1 tvg-id="PL\u2503 4FUN TV" tvg-name="PL\u2503 4FUN TV" tvg-logo="https://github.iopl%5Cu2503%204fun%20tv.png" group-title="Portal_3",PL\u2503 4FUN TV
@@ -31387,68 +31297,14 @@ http://localhost/ch/1729300_
 http://localhost/ch/1729302_
 #EXTINF:-1 tvg-id="PL\u2503 NUTA GOLD" tvg-name="PL\u2503 NUTA GOLD" tvg-logo="https://github.iopl%5Cu2503%20nuta%20gold.png" group-title="Portal_3",PL\u2503 NUTA GOLD
 http://localhost/ch/1729303_
-#EXTINF:-1 tvg-id="PL\u2503 VEVO 70'S" tvg-name="PL\u2503 VEVO 70'S" tvg-logo="https://github.iopl%5Cu2503%20vevo%2070%27s.png" group-title="Portal_3",PL\u2503 VEVO 70'S
-http://localhost/ch/1729318_
-#EXTINF:-1 tvg-id="PL\u2503 VEVO 80'S" tvg-name="PL\u2503 VEVO 80'S" tvg-logo="https://github.iopl%5Cu2503%20vevo%2080%27s.png" group-title="Portal_3",PL\u2503 VEVO 80'S
-http://localhost/ch/1729317_
-#EXTINF:-1 tvg-id="PL\u2503 VEVO 90'S" tvg-name="PL\u2503 VEVO 90'S" tvg-logo="https://github.iopl%5Cu2503%20vevo%2090%27s.png" group-title="Portal_3",PL\u2503 VEVO 90'S
-http://localhost/ch/1729316_
-#EXTINF:-1 tvg-id="PL\u2503 VEVO COUNTRY" tvg-name="PL\u2503 VEVO COUNTRY" tvg-logo="https://github.iopl%5Cu2503%20vevo%20country.png" group-title="Portal_3",PL\u2503 VEVO COUNTRY
-http://localhost/ch/1729310_
-#EXTINF:-1 tvg-id="PL\u2503 VEVO LATINOS" tvg-name="PL\u2503 VEVO LATINOS" tvg-logo="https://github.iopl%5Cu2503%20vevo%20latinos.png" group-title="Portal_3",PL\u2503 VEVO LATINOS
-http://localhost/ch/1729313_
-#EXTINF:-1 tvg-id="PL\u2503 VEVO POP" tvg-name="PL\u2503 VEVO POP" tvg-logo="https://github.iopl%5Cu2503%20vevo%20pop.png" group-title="Portal_3",PL\u2503 VEVO POP
-http://localhost/ch/1729311_
-#EXTINF:-1 tvg-id="PL\u2503 VEVO R&B" tvg-name="PL\u2503 VEVO R&B" tvg-logo="https://github.iopl%5Cu2503%20vevo%20r%26b.png" group-title="Portal_3",PL\u2503 VEVO R&B
-http://localhost/ch/1729312_
-#EXTINF:-1 tvg-id="PL\u2503 KRONEHIT TV" tvg-name="PL\u2503 KRONEHIT TV" tvg-logo="https://github.iopl%5Cu2503%20kronehit%20tv.png" group-title="Portal_3",PL\u2503 KRONEHIT TV
-http://localhost/ch/1729334_
-#EXTINF:-1 tvg-id="PL\u2503 M2O TV" tvg-name="PL\u2503 M2O TV" tvg-logo="https://github.iopl%5Cu2503%20m2o%20tv.png" group-title="Portal_3",PL\u2503 M2O TV
-http://localhost/ch/1729308_
 #EXTINF:-1 tvg-id="PL\u2503 MEZZO" tvg-name="PL\u2503 MEZZO" tvg-logo="https://github.iopl%5Cu2503%20mezzo.png" group-title="Portal_3",PL\u2503 MEZZO
 http://localhost/ch/1729332_
-#EXTINF:-1 tvg-id="PL\u2503 MIXTAPE" tvg-name="PL\u2503 MIXTAPE" tvg-logo="https://github.iopl%5Cu2503%20mixtape.png" group-title="Portal_3",PL\u2503 MIXTAPE
-http://localhost/ch/1729306_
 #EXTINF:-1 tvg-id="PL\u2503 STARS TV" tvg-name="PL\u2503 STARS TV" tvg-logo="https://github.iopl%5Cu2503%20stars%20tv.png" group-title="Portal_3",PL\u2503 STARS TV
 http://localhost/ch/1729301_
 #EXTINF:-1 tvg-id="PL\u2503 SZLAGIER TV" tvg-name="PL\u2503 SZLAGIER TV" tvg-logo="https://github.iopl%5Cu2503%20szlagier%20tv.png" group-title="Portal_3",PL\u2503 SZLAGIER TV
 http://localhost/ch/1729307_
-#EXTINF:-1 tvg-id="PL\u2503 CLUBBING TV" tvg-name="PL\u2503 CLUBBING TV" tvg-logo="https://github.iopl%5Cu2503%20clubbing%20tv.png" group-title="Portal_3",PL\u2503 CLUBBING TV
-http://localhost/ch/1729319_
-#EXTINF:-1 tvg-id="PL\u2503 DANCE TV - BEST OF DANCE TV" tvg-name="PL\u2503 DANCE TV - BEST OF DANCE TV" tvg-logo="https://github.iopl%5Cu2503%20dance%20tv%20-%20best%20of%20dance%20tv.png" group-title="Portal_3",PL\u2503 DANCE TV - BEST OF DANCE TV
-http://localhost/ch/1729320_
-#EXTINF:-1 tvg-id="PL\u2503 DANCE TV - DEEP HOUSE DISTRICT" tvg-name="PL\u2503 DANCE TV - DEEP HOUSE DISTRICT" tvg-logo="https://github.iopl%5Cu2503%20dance%20tv%20-%20deep%20house%20district.png" group-title="Portal_3",PL\u2503 DANCE TV - DEEP HOUSE DISTRICT
-http://localhost/ch/1729321_
-#EXTINF:-1 tvg-id="PL\u2503 DANCE TV - TECH HOUSE TERRACE" tvg-name="PL\u2503 DANCE TV - TECH HOUSE TERRACE" tvg-logo="https://github.iopl%5Cu2503%20dance%20tv%20-%20tech%20house%20terrace.png" group-title="Portal_3",PL\u2503 DANCE TV - TECH HOUSE TERRACE
-http://localhost/ch/1729323_
-#EXTINF:-1 tvg-id="PL\u2503 DANCE TV - TECHNO WAREHOUSE" tvg-name="PL\u2503 DANCE TV - TECHNO WAREHOUSE" tvg-logo="https://github.iopl%5Cu2503%20dance%20tv%20-%20techno%20warehouse.png" group-title="Portal_3",PL\u2503 DANCE TV - TECHNO WAREHOUSE
-http://localhost/ch/1729322_
-#EXTINF:-1 tvg-id="PL\u2503 DANCE TV 5" tvg-name="PL\u2503 DANCE TV 5" tvg-logo="https://github.iopl%5Cu2503%20dance%20tv%205.png" group-title="Portal_3",PL\u2503 DANCE TV 5
-http://localhost/ch/1729324_
-#EXTINF:-1 tvg-id="PL\u2503 DANCE TV 6" tvg-name="PL\u2503 DANCE TV 6" tvg-logo="https://github.iopl%5Cu2503%20dance%20tv%206.png" group-title="Portal_3",PL\u2503 DANCE TV 6
-http://localhost/ch/1729325_
-#EXTINF:-1 tvg-id="PL\u2503 DANCE TV 7" tvg-name="PL\u2503 DANCE TV 7" tvg-logo="https://github.iopl%5Cu2503%20dance%20tv%207.png" group-title="Portal_3",PL\u2503 DANCE TV 7
-http://localhost/ch/1729326_
-#EXTINF:-1 tvg-id="PL\u2503 TV REGIONALNA ZARY" tvg-name="PL\u2503 TV REGIONALNA ZARY" tvg-logo="https://github.iopl%5Cu2503%20tv%20regionalna%20zary.png" group-title="Portal_3",PL\u2503 TV REGIONALNA ZARY
-http://localhost/ch/1729337_
-#EXTINF:-1 tvg-id="PL\u2503 TV REGIONALNA" tvg-name="PL\u2503 TV REGIONALNA" tvg-logo="https://github.iopl%5Cu2503%20tv%20regionalna.png" group-title="Portal_3",PL\u2503 TV REGIONALNA
-http://localhost/ch/1729349_
-#EXTINF:-1 tvg-id="PL\u2503 SFERA TV" tvg-name="PL\u2503 SFERA TV" tvg-logo="https://github.iopl%5Cu2503%20sfera%20tv.png" group-title="Portal_3",PL\u2503 SFERA TV
-http://localhost/ch/1729338_
-#EXTINF:-1 tvg-id="PL\u2503 LUBELSKA TV" tvg-name="PL\u2503 LUBELSKA TV" tvg-logo="https://github.iopl%5Cu2503%20lubelska%20tv.png" group-title="Portal_3",PL\u2503 LUBELSKA TV
-http://localhost/ch/1729339_
-#EXTINF:-1 tvg-id="PL\u2503 TVK STELLA" tvg-name="PL\u2503 TVK STELLA" tvg-logo="https://github.iopl%5Cu2503%20tvk%20stella.png" group-title="Portal_3",PL\u2503 TVK STELLA
-http://localhost/ch/1729340_
-#EXTINF:-1 tvg-id="PL\u2503 TV MAZOWSZE" tvg-name="PL\u2503 TV MAZOWSZE" tvg-logo="https://github.iopl%5Cu2503%20tv%20mazowsze.png" group-title="Portal_3",PL\u2503 TV MAZOWSZE
-http://localhost/ch/1729341_
-#EXTINF:-1 tvg-id="PL\u2503 TV ASTA" tvg-name="PL\u2503 TV ASTA" tvg-logo="https://github.iopl%5Cu2503%20tv%20asta.png" group-title="Portal_3",PL\u2503 TV ASTA
-http://localhost/ch/1729342_
 #EXTINF:-1 tvg-id="PL\u2503 TVS" tvg-name="PL\u2503 TVS" tvg-logo="https://github.iopl%5Cu2503%20tvs.png" group-title="Portal_3",PL\u2503 TVS
 http://localhost/ch/1729343_
-#EXTINF:-1 tvg-id="PL\u2503 TWOJA TV" tvg-name="PL\u2503 TWOJA TV" tvg-logo="https://github.iopl%5Cu2503%20twoja%20tv.png" group-title="Portal_3",PL\u2503 TWOJA TV
-http://localhost/ch/1729344_
-#EXTINF:-1 tvg-id="PL\u2503 TV JASLO" tvg-name="PL\u2503 TV JASLO" tvg-logo="https://github.iopl%5Cu2503%20tv%20jaslo.png" group-title="Portal_3",PL\u2503 TV JASLO
-http://localhost/ch/1729346_
 #EXTINF:-1 tvg-id="PL\u2503 TV KUJAWY" tvg-name="PL\u2503 TV KUJAWY" tvg-logo="https://github.iopl%5Cu2503%20tv%20kujawy.png" group-title="Portal_3",PL\u2503 TV KUJAWY
 http://localhost/ch/1729347_
 #EXTINF:-1 tvg-id="PL\u2503 TV REGIO" tvg-name="PL\u2503 TV REGIO" tvg-logo="https://github.iopl%5Cu2503%20tv%20regio.png" group-title="Portal_3",PL\u2503 TV REGIO
@@ -31457,10 +31313,6 @@ http://localhost/ch/1729348_
 http://localhost/ch/1729350_
 #EXTINF:-1 tvg-id="PL\u2503 TVT" tvg-name="PL\u2503 TVT" tvg-logo="https://github.iopl%5Cu2503%20tvt.png" group-title="Portal_3",PL\u2503 TVT
 http://localhost/ch/1729351_
-#EXTINF:-1 tvg-id="PL\u2503 TVT ZGORZELEC" tvg-name="PL\u2503 TVT ZGORZELEC" tvg-logo="https://github.iopl%5Cu2503%20tvt%20zgorzelec.png" group-title="Portal_3",PL\u2503 TVT ZGORZELEC
-http://localhost/ch/1729352_
-#EXTINF:-1 tvg-id="PL\u2503 WTK" tvg-name="PL\u2503 WTK" tvg-logo="https://github.iopl%5Cu2503%20wtk.png" group-title="Portal_3",PL\u2503 WTK
-http://localhost/ch/1729353_
 #EXTINF:-1 tvg-id="PL\u2503 TVP WILNO" tvg-name="PL\u2503 TVP WILNO" tvg-logo="https://github.iopl%5Cu2503%20tvp%20wilno.png" group-title="Portal_3",PL\u2503 TVP WILNO
 http://localhost/ch/1729354_
 #EXTINF:-1 tvg-id="PL\u2503 TVP3 BIALYSTOK" tvg-name="PL\u2503 TVP3 BIALYSTOK" tvg-logo="https://github.iopl%5Cu2503%20tvp3%20bialystok.png" group-title="Portal_3",PL\u2503 TVP3 BIALYSTOK
