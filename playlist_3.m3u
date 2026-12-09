@@ -3637,7 +3637,7 @@ http://localhost/ch/1141386_
 http://localhost/ch/1141385_
 #EXTINF:-1 tvg-id="LIVE EVENT 34 -" tvg-name="LIVE EVENT 34 -" tvg-logo="https://github.iolive%20event%2034%20-.png" group-title="Portal_3",LIVE EVENT 34 -
 http://localhost/ch/1141384_
-#EXTINF:-1 tvg-id="UFC 00 :  FURY FC 126 start:2026-12-06 23:25:00 stop:2026-12-07 04:30:00" tvg-name="UFC 00 :  FURY FC 126 start:2026-12-06 23:25:00 stop:2026-12-07 04:30:00" tvg-logo="https://github.ioufc%2000%20%3A%20%20fury%20fc%20126%20start%3A2026-12-06%2023%3A25%3A00%20stop%3A2026-12-07%2004%3A30%3A00.png" group-title="Portal_3",UFC 00 :  FURY FC 126 start:2026-12-06 23:25:00 stop:2026-12-07 04:30:00
+#EXTINF:-1 tvg-id="UFC event: 0 name: UFC 335: ON THE LINE start:2026-12-09 23:55:00 stop:2026-12-10 05:00:00" tvg-name="UFC event: 0 name: UFC 335: ON THE LINE start:2026-12-09 23:55:00 stop:2026-12-10 05:00:00" tvg-logo="https://github.ioufc%20event%3A%200%20name%3A%20ufc%20335%3A%20on%20the%20line%20start%3A2026-12-09%2023%3A55%3A00%20stop%3A2026-12-10%2005%3A00%3A00.png" group-title="Portal_3",UFC event: 0 name: UFC 335: ON THE LINE start:2026-12-09 23:55:00 stop:2026-12-10 05:00:00
 http://localhost/ch/181569_
 #EXTINF:-1 tvg-id="UFC 01 : 559 FIGHTS: 129 start:2026-12-07 02:55:00 stop:2026-12-07 08:00:00" tvg-name="UFC 01 : 559 FIGHTS: 129 start:2026-12-07 02:55:00 stop:2026-12-07 08:00:00" tvg-logo="https://github.ioufc%2001%20%3A%20559%20fights%3A%20129%20start%3A2026-12-07%2002%3A55%3A00%20stop%3A2026-12-07%2008%3A00%3A00.png" group-title="Portal_3",UFC 01 : 559 FIGHTS: 129 start:2026-12-07 02:55:00 stop:2026-12-07 08:00:00
 http://localhost/ch/181568_
@@ -3753,13 +3753,13 @@ http://localhost/ch/1091523_
 http://localhost/ch/1972846_
 #EXTINF:-1 tvg-id="PPV\u2503 TENNIS CHANNEL FHD" tvg-name="PPV\u2503 TENNIS CHANNEL FHD" tvg-logo="https://github.ioppv%5Cu2503%20tennis%20channel%20fhd.png" group-title="Portal_3",PPV\u2503 TENNIS CHANNEL FHD
 http://localhost/ch/1972847_
-#EXTINF:-1 tvg-id="Thiem, Dominic vs Fognini, Fabio @ Dec 4 19:00 PM - Ischgl Trophy :Tennis  01" tvg-name="Thiem, Dominic vs Fognini, Fabio @ Dec 4 19:00 PM - Ischgl Trophy :Tennis  01" tvg-logo="https://github.iothiem%2C%20dominic%20vs%20fognini%2C%20fabio%20%40%20dec%204%2019%3A00%20pm%20-%20ischgl%20trophy%20%3Atennis%20%2001.png" group-title="Portal_3",Thiem, Dominic vs Fognini, Fabio @ Dec 4 19:00 PM - Ischgl Trophy :Tennis  01
+#EXTINF:-1 tvg-id="Kouame, Moise vs Basile, Pierluigi @ Dec 9 14:00 PM - Next Gen ATP Finals :Tennis  01" tvg-name="Kouame, Moise vs Basile, Pierluigi @ Dec 9 14:00 PM - Next Gen ATP Finals :Tennis  01" tvg-logo="https://github.iokouame%2C%20moise%20vs%20basile%2C%20pierluigi%20%40%20dec%209%2014%3A00%20pm%20-%20next%20gen%20atp%20finals%20%3Atennis%20%2001.png" group-title="Portal_3",Kouame, Moise vs Basile, Pierluigi @ Dec 9 14:00 PM - Next Gen ATP Finals :Tennis  01
 http://localhost/ch/1972796_
-#EXTINF:-1 tvg-id="Kohlschreiber, Philipp vs Baghdatis, Marcos @ Dec 4 19:30 PM - Ischgl Trophy :Tennis  02" tvg-name="Kohlschreiber, Philipp vs Baghdatis, Marcos @ Dec 4 19:30 PM - Ischgl Trophy :Tennis  02" tvg-logo="https://github.iokohlschreiber%2C%20philipp%20vs%20baghdatis%2C%20marcos%20%40%20dec%204%2019%3A30%20pm%20-%20ischgl%20trophy%20%3Atennis%20%2002.png" group-title="Portal_3",Kohlschreiber, Philipp vs Baghdatis, Marcos @ Dec 4 19:30 PM - Ischgl Trophy :Tennis  02
+#EXTINF:-1 tvg-id="Sakamoto, Rei vs Kumstat, Jan @ Dec 9 15:10 PM - Next Gen ATP Finals :Tennis  02" tvg-name="Sakamoto, Rei vs Kumstat, Jan @ Dec 9 15:10 PM - Next Gen ATP Finals :Tennis  02" tvg-logo="https://github.iosakamoto%2C%20rei%20vs%20kumstat%2C%20jan%20%40%20dec%209%2015%3A10%20pm%20-%20next%20gen%20atp%20finals%20%3Atennis%20%2002.png" group-title="Portal_3",Sakamoto, Rei vs Kumstat, Jan @ Dec 9 15:10 PM - Next Gen ATP Finals :Tennis  02
 http://localhost/ch/1972797_
-#EXTINF:-1 tvg-id="TBD vs TBD @ Dec 4 20:00 PM - Ischgl Trophy :Tennis  03" tvg-name="TBD vs TBD @ Dec 4 20:00 PM - Ischgl Trophy :Tennis  03" tvg-logo="https://github.iotbd%20vs%20tbd%20%40%20dec%204%2020%3A00%20pm%20-%20ischgl%20trophy%20%3Atennis%20%2003.png" group-title="Portal_3",TBD vs TBD @ Dec 4 20:00 PM - Ischgl Trophy :Tennis  03
+#EXTINF:-1 tvg-id="Cina, Federico vs Blanch, Darwin @ Dec 9 19:30 PM - Next Gen ATP Finals :Tennis  03" tvg-name="Cina, Federico vs Blanch, Darwin @ Dec 9 19:30 PM - Next Gen ATP Finals :Tennis  03" tvg-logo="https://github.iocina%2C%20federico%20vs%20blanch%2C%20darwin%20%40%20dec%209%2019%3A30%20pm%20-%20next%20gen%20atp%20finals%20%3Atennis%20%2003.png" group-title="Portal_3",Cina, Federico vs Blanch, Darwin @ Dec 9 19:30 PM - Next Gen ATP Finals :Tennis  03
 http://localhost/ch/1972798_
-#EXTINF:-1 tvg-id="Johansson T, Koubek S vs Melzer J, Haas T @ Dec 4 20:30 PM - Ischgl Trophy :Tennis  04" tvg-name="Johansson T, Koubek S vs Melzer J, Haas T @ Dec 4 20:30 PM - Ischgl Trophy :Tennis  04" tvg-logo="https://github.iojohansson%20t%2C%20koubek%20s%20vs%20melzer%20j%2C%20haas%20t%20%40%20dec%204%2020%3A30%20pm%20-%20ischgl%20trophy%20%3Atennis%20%2004.png" group-title="Portal_3",Johansson T, Koubek S vs Melzer J, Haas T @ Dec 4 20:30 PM - Ischgl Trophy :Tennis  04
+#EXTINF:-1 tvg-id="Landaluce, Martin vs Schwaerzler, Joel @ Dec 9 20:40 PM - Next Gen ATP Finals :Tennis  04" tvg-name="Landaluce, Martin vs Schwaerzler, Joel @ Dec 9 20:40 PM - Next Gen ATP Finals :Tennis  04" tvg-logo="https://github.iolandaluce%2C%20martin%20vs%20schwaerzler%2C%20joel%20%40%20dec%209%2020%3A40%20pm%20-%20next%20gen%20atp%20finals%20%3Atennis%20%2004.png" group-title="Portal_3",Landaluce, Martin vs Schwaerzler, Joel @ Dec 9 20:40 PM - Next Gen ATP Finals :Tennis  04
 http://localhost/ch/1972799_
 #EXTINF:-1 tvg-id=":Tennis  05" tvg-name=":Tennis  05" tvg-logo="https://github.io%3Atennis%20%2005.png" group-title="Portal_3",:Tennis  05
 http://localhost/ch/1972800_
@@ -10065,25 +10065,25 @@ http://localhost/ch/1314085_
 http://localhost/ch/1314086_
 #EXTINF:-1 tvg-id="UK\u2503 HUB PREMIER 11 FHD" tvg-name="UK\u2503 HUB PREMIER 11 FHD" tvg-logo="https://github.iouk%5Cu2503%20hub%20premier%2011%20fhd.png" group-title="Portal_3",UK\u2503 HUB PREMIER 11 FHD
 http://localhost/ch/1314087_
-#EXTINF:-1 tvg-id="UEFA | 01 - Viking vs Feyenoord 17:45pm" tvg-name="UEFA | 01 - Viking vs Feyenoord 17:45pm" tvg-logo="https://github.iouefa%20%7C%2001%20-%20viking%20vs%20feyenoord%2017%3A45pm.png" group-title="Portal_3",UEFA | 01 - Viking vs Feyenoord 17:45pm
+#EXTINF:-1 tvg-id="UEFA | 01 - Real Betis vs Como 5:45 PM" tvg-name="UEFA | 01 - Real Betis vs Como 5:45 PM" tvg-logo="https://github.iouefa%20%7C%2001%20-%20real%20betis%20vs%20como%205%3A45%20pm.png" group-title="Portal_3",UEFA | 01 - Real Betis vs Como 5:45 PM
 http://localhost/ch/830068_
-#EXTINF:-1 tvg-id="UEFA | 02 - Villareal vs Sabah 17:45pm" tvg-name="UEFA | 02 - Villareal vs Sabah 17:45pm" tvg-logo="https://github.iouefa%20%7C%2002%20-%20villareal%20vs%20sabah%2017%3A45pm.png" group-title="Portal_3",UEFA | 02 - Villareal vs Sabah 17:45pm
+#EXTINF:-1 tvg-id="UEFA | 02 - Slovan Bratislava vs Shakhtar Donetsk 5:45 PM" tvg-name="UEFA | 02 - Slovan Bratislava vs Shakhtar Donetsk 5:45 PM" tvg-logo="https://github.iouefa%20%7C%2002%20-%20slovan%20bratislava%20vs%20shakhtar%20donetsk%205%3A45%20pm.png" group-title="Portal_3",UEFA | 02 - Slovan Bratislava vs Shakhtar Donetsk 5:45 PM
 http://localhost/ch/830067_
-#EXTINF:-1 tvg-id="UEFA | 03 - UCL GOALS SHOW 20:00" tvg-name="UEFA | 03 - UCL GOALS SHOW 20:00" tvg-logo="https://github.iouefa%20%7C%2003%20-%20ucl%20goals%20show%2020%3A00.png" group-title="Portal_3",UEFA | 03 - UCL GOALS SHOW 20:00
+#EXTINF:-1 tvg-id="UEFA | 03 - Arsenal vs Real Madrid 8:00 PM" tvg-name="UEFA | 03 - Arsenal vs Real Madrid 8:00 PM" tvg-logo="https://github.iouefa%20%7C%2003%20-%20arsenal%20vs%20real%20madrid%208%3A00%20pm.png" group-title="Portal_3",UEFA | 03 - Arsenal vs Real Madrid 8:00 PM
 http://localhost/ch/830066_
-#EXTINF:-1 tvg-id="UEFA | 04 - Aek Athens vs Galatasaray 20:00" tvg-name="UEFA | 04 - Aek Athens vs Galatasaray 20:00" tvg-logo="https://github.iouefa%20%7C%2004%20-%20aek%20athens%20vs%20galatasaray%2020%3A00.png" group-title="Portal_3",UEFA | 04 - Aek Athens vs Galatasaray 20:00
+#EXTINF:-1 tvg-id="UEFA | 04 - Borussia Dortmund vs Inter Milan 8:00 PM" tvg-name="UEFA | 04 - Borussia Dortmund vs Inter Milan 8:00 PM" tvg-logo="https://github.iouefa%20%7C%2004%20-%20borussia%20dortmund%20vs%20inter%20milan%208%3A00%20pm.png" group-title="Portal_3",UEFA | 04 - Borussia Dortmund vs Inter Milan 8:00 PM
 http://localhost/ch/830065_
-#EXTINF:-1 tvg-id="UEFA | 05 - Aston VIlla vs PSG 20:00" tvg-name="UEFA | 05 - Aston VIlla vs PSG 20:00" tvg-logo="https://github.iouefa%20%7C%2005%20-%20aston%20villa%20vs%20psg%2020%3A00.png" group-title="Portal_3",UEFA | 05 - Aston VIlla vs PSG 20:00
+#EXTINF:-1 tvg-id="UEFA | 05 - LASK vs Fenerbah\u00e7e 8:00 PM" tvg-name="UEFA | 05 - LASK vs Fenerbah\u00e7e 8:00 PM" tvg-logo="https://github.iouefa%20%7C%2005%20-%20lask%20vs%20fenerbah%5Cu00e7e%208%3A00%20pm.png" group-title="Portal_3",UEFA | 05 - LASK vs Fenerbah\u00e7e 8:00 PM
 http://localhost/ch/830064_
-#EXTINF:-1 tvg-id="UEFA | 06 - Barcelona vs manchester City 20:00" tvg-name="UEFA | 06 - Barcelona vs manchester City 20:00" tvg-logo="https://github.iouefa%20%7C%2006%20-%20barcelona%20vs%20manchester%20city%2020%3A00.png" group-title="Portal_3",UEFA | 06 - Barcelona vs manchester City 20:00
+#EXTINF:-1 tvg-id="UEFA | 06 - Lens vs Bod\u00f8 \/ Glimt 8:00 PM" tvg-name="UEFA | 06 - Lens vs Bod\u00f8 \/ Glimt 8:00 PM" tvg-logo="https://github.iouefa%20%7C%2006%20-%20lens%20vs%20bod%5Cu00f8%20%5C/%20glimt%208%3A00%20pm.png" group-title="Portal_3",UEFA | 06 - Lens vs Bod\u00f8 \/ Glimt 8:00 PM
 http://localhost/ch/830063_
-#EXTINF:-1 tvg-id="UEFA | 07 - Bayern Munich vs Slavia Prague 20:00" tvg-name="UEFA | 07 - Bayern Munich vs Slavia Prague 20:00" tvg-logo="https://github.iouefa%20%7C%2007%20-%20bayern%20munich%20vs%20slavia%20prague%2020%3A00.png" group-title="Portal_3",UEFA | 07 - Bayern Munich vs Slavia Prague 20:00
+#EXTINF:-1 tvg-id="UEFA | 07 - Liverpool vs Porto 8:00 PM" tvg-name="UEFA | 07 - Liverpool vs Porto 8:00 PM" tvg-logo="https://github.iouefa%20%7C%2007%20-%20liverpool%20vs%20porto%208%3A00%20pm.png" group-title="Portal_3",UEFA | 07 - Liverpool vs Porto 8:00 PM
 http://localhost/ch/830062_
-#EXTINF:-1 tvg-id="UEFA | 08 - Manchester United vs RB Leipzig 20:00" tvg-name="UEFA | 08 - Manchester United vs RB Leipzig 20:00" tvg-logo="https://github.iouefa%20%7C%2008%20-%20manchester%20united%20vs%20rb%20leipzig%2020%3A00.png" group-title="Portal_3",UEFA | 08 - Manchester United vs RB Leipzig 20:00
+#EXTINF:-1 tvg-id="UEFA | 08 - PSV vs Atl\u00e9tico Madrid 8:00 PM" tvg-name="UEFA | 08 - PSV vs Atl\u00e9tico Madrid 8:00 PM" tvg-logo="https://github.iouefa%20%7C%2008%20-%20psv%20vs%20atl%5Cu00e9tico%20madrid%208%3A00%20pm.png" group-title="Portal_3",UEFA | 08 - PSV vs Atl\u00e9tico Madrid 8:00 PM
 http://localhost/ch/830061_
-#EXTINF:-1 tvg-id="UEFA | 09 - Napoli vs Club Brugge 20:00" tvg-name="UEFA | 09 - Napoli vs Club Brugge 20:00" tvg-logo="https://github.iouefa%20%7C%2009%20-%20napoli%20vs%20club%20brugge%2020%3A00.png" group-title="Portal_3",UEFA | 09 - Napoli vs Club Brugge 20:00
+#EXTINF:-1 tvg-id="UEFA | 09 - Stuttgart vs Lille 8:00 PM" tvg-name="UEFA | 09 - Stuttgart vs Lille 8:00 PM" tvg-logo="https://github.iouefa%20%7C%2009%20-%20stuttgart%20vs%20lille%208%3A00%20pm.png" group-title="Portal_3",UEFA | 09 - Stuttgart vs Lille 8:00 PM
 http://localhost/ch/830060_
-#EXTINF:-1 tvg-id="UEFA | 10 - Roma vs Sporting CP 20:00" tvg-name="UEFA | 10 - Roma vs Sporting CP 20:00" tvg-logo="https://github.iouefa%20%7C%2010%20-%20roma%20vs%20sporting%20cp%2020%3A00.png" group-title="Portal_3",UEFA | 10 - Roma vs Sporting CP 20:00
+#EXTINF:-1 tvg-id="UEFA | 10 - UCL GOALS SHOW" tvg-name="UEFA | 10 - UCL GOALS SHOW" tvg-logo="https://github.iouefa%20%7C%2010%20-%20ucl%20goals%20show.png" group-title="Portal_3",UEFA | 10 - UCL GOALS SHOW
 http://localhost/ch/830059_
 #EXTINF:-1 tvg-id="UEFA | 11 - Hoffenheim vs Sturm Graz 20:00pm" tvg-name="UEFA | 11 - Hoffenheim vs Sturm Graz 20:00pm" tvg-logo="https://github.iouefa%20%7C%2011%20-%20hoffenheim%20vs%20sturm%20graz%2020%3A00pm.png" group-title="Portal_3",UEFA | 11 - Hoffenheim vs Sturm Graz 20:00pm
 http://localhost/ch/830058_
@@ -12241,7 +12241,7 @@ http://localhost/ch/941582_
 http://localhost/ch/941581_
 #EXTINF:-1 tvg-id="FR\u2503 DAZEN EVENT 10 HD" tvg-name="FR\u2503 DAZEN EVENT 10 HD" tvg-logo="https://github.iofr%5Cu2503%20dazen%20event%2010%20hd.png" group-title="Portal_3",FR\u2503 DAZEN EVENT 10 HD
 http://localhost/ch/941580_
-#EXTINF:-1 tvg-id="D+ FR 01|  L'\u00c9quipe du soir (2026-12-10 22:00:00)" tvg-name="D+ FR 01|  L'\u00c9quipe du soir (2026-12-10 22:00:00)" tvg-logo="https://github.iod%2B%20fr%2001%7C%20%20l%27%5Cu00c9quipe%20du%20soir%20%282026-12-10%2022%3A00%3A00%29.png" group-title="Portal_3",D+ FR 01|  L'\u00c9quipe du soir (2026-12-10 22:00:00)
+#EXTINF:-1 tvg-id="D+ FR 01|  L'\u00c9quipe du soir (2026-12-11 04:50:00)" tvg-name="D+ FR 01|  L'\u00c9quipe du soir (2026-12-11 04:50:00)" tvg-logo="https://github.iod%2B%20fr%2001%7C%20%20l%27%5Cu00c9quipe%20du%20soir%20%282026-12-11%2004%3A50%3A00%29.png" group-title="Portal_3",D+ FR 01|  L'\u00c9quipe du soir (2026-12-11 04:50:00)
 http://localhost/ch/1987629_
 #EXTINF:-1 tvg-id="D+ FR 02|  NCAA Swimming & Diving - Georgia Fall Invitational (Diving Prelims) (2026-11-21 16:20:00)" tvg-name="D+ FR 02|  NCAA Swimming & Diving - Georgia Fall Invitational (Diving Prelims) (2026-11-21 16:20:00)" tvg-logo="https://github.iod%2B%20fr%2002%7C%20%20ncaa%20swimming%20%26%20diving%20-%20georgia%20fall%20invitational%20%28diving%20prelims%29%20%282026-11-21%2016%3A20%3A00%29.png" group-title="Portal_3",D+ FR 02|  NCAA Swimming & Diving - Georgia Fall Invitational (Diving Prelims) (2026-11-21 16:20:00)
 http://localhost/ch/1987630_
@@ -21119,25 +21119,25 @@ http://localhost/ch/569230_
 http://localhost/ch/569229_
 #EXTINF:-1 tvg-id="US\u2503 NBA REPLAY 17 HD" tvg-name="US\u2503 NBA REPLAY 17 HD" tvg-logo="https://github.ious%5Cu2503%20nba%20replay%2017%20hd.png" group-title="Portal_3",US\u2503 NBA REPLAY 17 HD
 http://localhost/ch/569228_
-#EXTINF:-1 tvg-id="NHL | 01 - 7pm Golden Knights @ Canadiens" tvg-name="NHL | 01 - 7pm Golden Knights @ Canadiens" tvg-logo="https://github.ionhl%20%7C%2001%20-%207pm%20golden%20knights%20%40%20canadiens.png" group-title="Portal_3",NHL | 01 - 7pm Golden Knights @ Canadiens
+#EXTINF:-1 tvg-id="NHL | 01 - 7pm Red Wings @ Devils" tvg-name="NHL | 01 - 7pm Red Wings @ Devils" tvg-logo="https://github.ionhl%20%7C%2001%20-%207pm%20red%20wings%20%40%20devils.png" group-title="Portal_3",NHL | 01 - 7pm Red Wings @ Devils
 http://localhost/ch/1120139_
-#EXTINF:-1 tvg-id="NHL | 02 - 7pm Ducks @ Senators" tvg-name="NHL | 02 - 7pm Ducks @ Senators" tvg-logo="https://github.ionhl%20%7C%2002%20-%207pm%20ducks%20%40%20senators.png" group-title="Portal_3",NHL | 02 - 7pm Ducks @ Senators
+#EXTINF:-1 tvg-id="NHL | 02 - 7:30pm Maple Leafs @ Stars" tvg-name="NHL | 02 - 7:30pm Maple Leafs @ Stars" tvg-logo="https://github.ionhl%20%7C%2002%20-%207%3A30pm%20maple%20leafs%20%40%20stars.png" group-title="Portal_3",NHL | 02 - 7:30pm Maple Leafs @ Stars
 http://localhost/ch/1120140_
-#EXTINF:-1 tvg-id="NHL | 03 - 7pm Bruins @ Panthers" tvg-name="NHL | 03 - 7pm Bruins @ Panthers" tvg-logo="https://github.ionhl%20%7C%2003%20-%207pm%20bruins%20%40%20panthers.png" group-title="Portal_3",NHL | 03 - 7pm Bruins @ Panthers
+#EXTINF:-1 tvg-id="NHL | 03 - 9:30pm Sharks @ Kings" tvg-name="NHL | 03 - 9:30pm Sharks @ Kings" tvg-logo="https://github.ionhl%20%7C%2003%20-%209%3A30pm%20sharks%20%40%20kings.png" group-title="Portal_3",NHL | 03 - 9:30pm Sharks @ Kings
 http://localhost/ch/1120141_
-#EXTINF:-1 tvg-id="NHL | 04 - 7pm Rangers @ Hurricanes" tvg-name="NHL | 04 - 7pm Rangers @ Hurricanes" tvg-logo="https://github.ionhl%20%7C%2004%20-%207pm%20rangers%20%40%20hurricanes.png" group-title="Portal_3",NHL | 04 - 7pm Rangers @ Hurricanes
+#EXTINF:-1 tvg-id="NHL | 04 -" tvg-name="NHL | 04 -" tvg-logo="https://github.ionhl%20%7C%2004%20-.png" group-title="Portal_3",NHL | 04 -
 http://localhost/ch/1120142_
-#EXTINF:-1 tvg-id="NHL | 05 - 7pm Flyers @ Jets" tvg-name="NHL | 05 - 7pm Flyers @ Jets" tvg-logo="https://github.ionhl%20%7C%2005%20-%207pm%20flyers%20%40%20jets.png" group-title="Portal_3",NHL | 05 - 7pm Flyers @ Jets
+#EXTINF:-1 tvg-id="NHL | 05 -" tvg-name="NHL | 05 -" tvg-logo="https://github.ionhl%20%7C%2005%20-.png" group-title="Portal_3",NHL | 05 -
 http://localhost/ch/1120143_
-#EXTINF:-1 tvg-id="NHL | 06 - 7:30pm Blackhawks @ Penguins" tvg-name="NHL | 06 - 7:30pm Blackhawks @ Penguins" tvg-logo="https://github.ionhl%20%7C%2006%20-%207%3A30pm%20blackhawks%20%40%20penguins.png" group-title="Portal_3",NHL | 06 - 7:30pm Blackhawks @ Penguins
+#EXTINF:-1 tvg-id="NHL | 06 -" tvg-name="NHL | 06 -" tvg-logo="https://github.ionhl%20%7C%2006%20-.png" group-title="Portal_3",NHL | 06 -
 http://localhost/ch/1120144_
-#EXTINF:-1 tvg-id="NHL | 07 - 8pm Avalanche @ Blues" tvg-name="NHL | 07 - 8pm Avalanche @ Blues" tvg-logo="https://github.ionhl%20%7C%2007%20-%208pm%20avalanche%20%40%20blues.png" group-title="Portal_3",NHL | 07 - 8pm Avalanche @ Blues
+#EXTINF:-1 tvg-id="NHL | 07 -" tvg-name="NHL | 07 -" tvg-logo="https://github.ionhl%20%7C%2007%20-.png" group-title="Portal_3",NHL | 07 -
 http://localhost/ch/1120145_
-#EXTINF:-1 tvg-id="NHL | 08 - 8pm Predators @ Flames" tvg-name="NHL | 08 - 8pm Predators @ Flames" tvg-logo="https://github.ionhl%20%7C%2008%20-%208pm%20predators%20%40%20flames.png" group-title="Portal_3",NHL | 08 - 8pm Predators @ Flames
+#EXTINF:-1 tvg-id="NHL | 08 -" tvg-name="NHL | 08 -" tvg-logo="https://github.ionhl%20%7C%2008%20-.png" group-title="Portal_3",NHL | 08 -
 http://localhost/ch/1120146_
-#EXTINF:-1 tvg-id="NHL | 09 - 8pm Oilers @ Wild" tvg-name="NHL | 09 - 8pm Oilers @ Wild" tvg-logo="https://github.ionhl%20%7C%2009%20-%208pm%20oilers%20%40%20wild.png" group-title="Portal_3",NHL | 09 - 8pm Oilers @ Wild
+#EXTINF:-1 tvg-id="NHL | 09 -" tvg-name="NHL | 09 -" tvg-logo="https://github.ionhl%20%7C%2009%20-.png" group-title="Portal_3",NHL | 09 -
 http://localhost/ch/1120147_
-#EXTINF:-1 tvg-id="NHL | 10 - 10pm Kraken @ Sharks" tvg-name="NHL | 10 - 10pm Kraken @ Sharks" tvg-logo="https://github.ionhl%20%7C%2010%20-%2010pm%20kraken%20%40%20sharks.png" group-title="Portal_3",NHL | 10 - 10pm Kraken @ Sharks
+#EXTINF:-1 tvg-id="NHL | 10 -" tvg-name="NHL | 10 -" tvg-logo="https://github.ionhl%20%7C%2010%20-.png" group-title="Portal_3",NHL | 10 -
 http://localhost/ch/1120148_
 #EXTINF:-1 tvg-id="NHL | 11 -" tvg-name="NHL | 11 -" tvg-logo="https://github.ionhl%20%7C%2011%20-.png" group-title="Portal_3",NHL | 11 -
 http://localhost/ch/1120149_
