@@ -3569,7 +3569,7 @@ http://localhost/ch/2455419_
 http://localhost/ch/2455418_
 #EXTINF:-1 tvg-id="\u2630\u2630\u2630\u2630 PPV LIVE EVENT\u2503 \u2630\u2630\u2630\u2630" tvg-name="\u2630\u2630\u2630\u2630 PPV LIVE EVENT\u2503 \u2630\u2630\u2630\u2630" tvg-logo="https://github.io%5Cu2630%5Cu2630%5Cu2630%5Cu2630%20ppv%20live%20event%5Cu2503%20%5Cu2630%5Cu2630%5Cu2630%5Cu2630.png" group-title="Portal_3",\u2630\u2630\u2630\u2630 PPV LIVE EVENT\u2503 \u2630\u2630\u2630\u2630
 http://localhost/ch/1141382_
-#EXTINF:-1 tvg-id="LIVE EVENT 01 -  5am ZFN 05 Insu v Pereira" tvg-name="LIVE EVENT 01 -  5am ZFN 05 Insu v Pereira" tvg-logo="https://github.iolive%20event%2001%20-%20%205am%20zfn%2005%20insu%20v%20pereira.png" group-title="Portal_3",LIVE EVENT 01 -  5am ZFN 05 Insu v Pereira
+#EXTINF:-1 tvg-id="LIVE EVENT 01 - NO EVENT" tvg-name="LIVE EVENT 01 - NO EVENT" tvg-logo="https://github.iolive%20event%2001%20-%20no%20event.png" group-title="Portal_3",LIVE EVENT 01 - NO EVENT
 http://localhost/ch/1141417_
 #EXTINF:-1 tvg-id="LIVE EVENT 02 - 8:10am Khyzhniak v Kongolo" tvg-name="LIVE EVENT 02 - 8:10am Khyzhniak v Kongolo" tvg-logo="https://github.iolive%20event%2002%20-%208%3A10am%20khyzhniak%20v%20kongolo.png" group-title="Portal_3",LIVE EVENT 02 - 8:10am Khyzhniak v Kongolo
 http://localhost/ch/1141416_
@@ -3577,7 +3577,7 @@ http://localhost/ch/1141416_
 http://localhost/ch/1141415_
 #EXTINF:-1 tvg-id="LIVE EVENT 04 - 2pm FSC 39" tvg-name="LIVE EVENT 04 - 2pm FSC 39" tvg-logo="https://github.iolive%20event%2004%20-%202pm%20fsc%2039.png" group-title="Portal_3",LIVE EVENT 04 - 2pm FSC 39
 http://localhost/ch/1141414_
-#EXTINF:-1 tvg-id="LIVE EVENT 05 - 5:45pm Prelims Haney v Pario" tvg-name="LIVE EVENT 05 - 5:45pm Prelims Haney v Pario" tvg-logo="https://github.iolive%20event%2005%20-%205%3A45pm%20prelims%20haney%20v%20pario.png" group-title="Portal_3",LIVE EVENT 05 - 5:45pm Prelims Haney v Pario
+#EXTINF:-1 tvg-id="LIVE EVENT 05 - 5:45pm Prelims Haney v Paro" tvg-name="LIVE EVENT 05 - 5:45pm Prelims Haney v Paro" tvg-logo="https://github.iolive%20event%2005%20-%205%3A45pm%20prelims%20haney%20v%20paro.png" group-title="Portal_3",LIVE EVENT 05 - 5:45pm Prelims Haney v Paro
 http://localhost/ch/1141413_
 #EXTINF:-1 tvg-id="LIVE EVENT 06 - 8pm Haney v Paro" tvg-name="LIVE EVENT 06 - 8pm Haney v Paro" tvg-logo="https://github.iolive%20event%2006%20-%208pm%20haney%20v%20paro.png" group-title="Portal_3",LIVE EVENT 06 - 8pm Haney v Paro
 http://localhost/ch/1141412_
