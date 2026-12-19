@@ -3575,7 +3575,7 @@ http://localhost/ch/1141417_
 http://localhost/ch/1141416_
 #EXTINF:-1 tvg-id="LIVE EVENT 03 - 11:30am\/2pm Cacace v Ball" tvg-name="LIVE EVENT 03 - 11:30am\/2pm Cacace v Ball" tvg-logo="https://github.iolive%20event%2003%20-%2011%3A30am%5C/2pm%20cacace%20v%20ball.png" group-title="Portal_3",LIVE EVENT 03 - 11:30am\/2pm Cacace v Ball
 http://localhost/ch/1141415_
-#EXTINF:-1 tvg-id="LIVE EVENT 04 - 2pm FSC 39" tvg-name="LIVE EVENT 04 - 2pm FSC 39" tvg-logo="https://github.iolive%20event%2004%20-%202pm%20fsc%2039.png" group-title="Portal_3",LIVE EVENT 04 - 2pm FSC 39
+#EXTINF:-1 tvg-id="LIVE EVENT 04 - NO EVENT" tvg-name="LIVE EVENT 04 - NO EVENT" tvg-logo="https://github.iolive%20event%2004%20-%20no%20event.png" group-title="Portal_3",LIVE EVENT 04 - NO EVENT
 http://localhost/ch/1141414_
 #EXTINF:-1 tvg-id="LIVE EVENT 05 - 5:45pm Prelims Haney v Paro" tvg-name="LIVE EVENT 05 - 5:45pm Prelims Haney v Paro" tvg-logo="https://github.iolive%20event%2005%20-%205%3A45pm%20prelims%20haney%20v%20paro.png" group-title="Portal_3",LIVE EVENT 05 - 5:45pm Prelims Haney v Paro
 http://localhost/ch/1141413_
@@ -20827,7 +20827,7 @@ http://localhost/ch/860862_
 http://localhost/ch/860850_
 #EXTINF:-1 tvg-id="USA\u2503 NFL RED ZONE HD" tvg-name="USA\u2503 NFL RED ZONE HD" tvg-logo="https://github.iousa%5Cu2503%20nfl%20red%20zone%20hd.png" group-title="Portal_3",USA\u2503 NFL RED ZONE HD
 http://localhost/ch/860851_
-#EXTINF:-1 tvg-id="NFL   | 4k - SNF 8:20pm Lions at Vikings" tvg-name="NFL   | 4k - SNF 8:20pm Lions at Vikings" tvg-logo="https://github.ionfl%20%20%20%7C%204k%20-%20snf%208%3A20pm%20lions%20at%20vikings.png" group-title="Portal_3",NFL   | 4k - SNF 8:20pm Lions at Vikings
+#EXTINF:-1 tvg-id="NFL   | 4k - SAT 5pm Seahawks at Eagles" tvg-name="NFL   | 4k - SAT 5pm Seahawks at Eagles" tvg-logo="https://github.ionfl%20%20%20%7C%204k%20-%20sat%205pm%20seahawks%20at%20eagles.png" group-title="Portal_3",NFL   | 4k - SAT 5pm Seahawks at Eagles
 http://localhost/ch/860849_
 #EXTINF:-1 tvg-id="NFL  | 01 -" tvg-name="NFL  | 01 -" tvg-logo="https://github.ionfl%20%20%7C%2001%20-.png" group-title="Portal_3",NFL  | 01 -
 http://localhost/ch/860848_
