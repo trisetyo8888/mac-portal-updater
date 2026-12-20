@@ -3571,13 +3571,13 @@ http://localhost/ch/2455418_
 http://localhost/ch/1141382_
 #EXTINF:-1 tvg-id="LIVE EVENT 01 - NO EVENT" tvg-name="LIVE EVENT 01 - NO EVENT" tvg-logo="https://github.iolive%20event%2001%20-%20no%20event.png" group-title="Portal_3",LIVE EVENT 01 - NO EVENT
 http://localhost/ch/1141417_
-#EXTINF:-1 tvg-id="LIVE EVENT 02 - 8:10am Khyzhniak v Kongolo" tvg-name="LIVE EVENT 02 - 8:10am Khyzhniak v Kongolo" tvg-logo="https://github.iolive%20event%2002%20-%208%3A10am%20khyzhniak%20v%20kongolo.png" group-title="Portal_3",LIVE EVENT 02 - 8:10am Khyzhniak v Kongolo
+#EXTINF:-1 tvg-id="LIVE EVENT 02 - NO EVENT" tvg-name="LIVE EVENT 02 - NO EVENT" tvg-logo="https://github.iolive%20event%2002%20-%20no%20event.png" group-title="Portal_3",LIVE EVENT 02 - NO EVENT
 http://localhost/ch/1141416_
-#EXTINF:-1 tvg-id="LIVE EVENT 03 - 11:30am\/2pm Cacace v Ball" tvg-name="LIVE EVENT 03 - 11:30am\/2pm Cacace v Ball" tvg-logo="https://github.iolive%20event%2003%20-%2011%3A30am%5C/2pm%20cacace%20v%20ball.png" group-title="Portal_3",LIVE EVENT 03 - 11:30am\/2pm Cacace v Ball
+#EXTINF:-1 tvg-id="LIVE EVENT 03 - NO EVENT" tvg-name="LIVE EVENT 03 - NO EVENT" tvg-logo="https://github.iolive%20event%2003%20-%20no%20event.png" group-title="Portal_3",LIVE EVENT 03 - NO EVENT
 http://localhost/ch/1141415_
 #EXTINF:-1 tvg-id="LIVE EVENT 04 - NO EVENT" tvg-name="LIVE EVENT 04 - NO EVENT" tvg-logo="https://github.iolive%20event%2004%20-%20no%20event.png" group-title="Portal_3",LIVE EVENT 04 - NO EVENT
 http://localhost/ch/1141414_
-#EXTINF:-1 tvg-id="LIVE EVENT 05 - 5:45pm Prelims Haney v Paro" tvg-name="LIVE EVENT 05 - 5:45pm Prelims Haney v Paro" tvg-logo="https://github.iolive%20event%2005%20-%205%3A45pm%20prelims%20haney%20v%20paro.png" group-title="Portal_3",LIVE EVENT 05 - 5:45pm Prelims Haney v Paro
+#EXTINF:-1 tvg-id="LIVE EVENT 05 - NO EVENT" tvg-name="LIVE EVENT 05 - NO EVENT" tvg-logo="https://github.iolive%20event%2005%20-%20no%20event.png" group-title="Portal_3",LIVE EVENT 05 - NO EVENT
 http://localhost/ch/1141413_
 #EXTINF:-1 tvg-id="LIVE EVENT 06 - 8pm Haney v Paro" tvg-name="LIVE EVENT 06 - 8pm Haney v Paro" tvg-logo="https://github.iolive%20event%2006%20-%208pm%20haney%20v%20paro.png" group-title="Portal_3",LIVE EVENT 06 - 8pm Haney v Paro
 http://localhost/ch/1141412_
@@ -20827,7 +20827,7 @@ http://localhost/ch/860862_
 http://localhost/ch/860850_
 #EXTINF:-1 tvg-id="USA\u2503 NFL RED ZONE HD" tvg-name="USA\u2503 NFL RED ZONE HD" tvg-logo="https://github.iousa%5Cu2503%20nfl%20red%20zone%20hd.png" group-title="Portal_3",USA\u2503 NFL RED ZONE HD
 http://localhost/ch/860851_
-#EXTINF:-1 tvg-id="NFL   | 4k - SAT 5pm Seahawks at Eagles" tvg-name="NFL   | 4k - SAT 5pm Seahawks at Eagles" tvg-logo="https://github.ionfl%20%20%20%7C%204k%20-%20sat%205pm%20seahawks%20at%20eagles.png" group-title="Portal_3",NFL   | 4k - SAT 5pm Seahawks at Eagles
+#EXTINF:-1 tvg-id="NFL   | 4k - SAT 8:20pm Bears at Bills" tvg-name="NFL   | 4k - SAT 8:20pm Bears at Bills" tvg-logo="https://github.ionfl%20%20%20%7C%204k%20-%20sat%208%3A20pm%20bears%20at%20bills.png" group-title="Portal_3",NFL   | 4k - SAT 8:20pm Bears at Bills
 http://localhost/ch/860849_
 #EXTINF:-1 tvg-id="NFL  | 01 -" tvg-name="NFL  | 01 -" tvg-logo="https://github.ionfl%20%20%7C%2001%20-.png" group-title="Portal_3",NFL  | 01 -
 http://localhost/ch/860848_
@@ -21127,11 +21127,11 @@ http://localhost/ch/569230_
 http://localhost/ch/569229_
 #EXTINF:-1 tvg-id="US\u2503 NBA REPLAY 17 HD" tvg-name="US\u2503 NBA REPLAY 17 HD" tvg-logo="https://github.ious%5Cu2503%20nba%20replay%2017%20hd.png" group-title="Portal_3",US\u2503 NBA REPLAY 17 HD
 http://localhost/ch/569228_
-#EXTINF:-1 tvg-id="NHL | 01 - 12pm Bruins @ Devils" tvg-name="NHL | 01 - 12pm Bruins @ Devils" tvg-logo="https://github.ionhl%20%7C%2001%20-%2012pm%20bruins%20%40%20devils.png" group-title="Portal_3",NHL | 01 - 12pm Bruins @ Devils
+#EXTINF:-1 tvg-id="NHL | 01 - 8am Senators @ Blackhawks" tvg-name="NHL | 01 - 8am Senators @ Blackhawks" tvg-logo="https://github.ionhl%20%7C%2001%20-%208am%20senators%20%40%20blackhawks.png" group-title="Portal_3",NHL | 01 - 8am Senators @ Blackhawks
 http://localhost/ch/1120139_
-#EXTINF:-1 tvg-id="NHL | 02 - 1pm Flames @ Panthers" tvg-name="NHL | 02 - 1pm Flames @ Panthers" tvg-logo="https://github.ionhl%20%7C%2002%20-%201pm%20flames%20%40%20panthers.png" group-title="Portal_3",NHL | 02 - 1pm Flames @ Panthers
+#EXTINF:-1 tvg-id="NHL | 02 - 1pm Flyers @ Bruins" tvg-name="NHL | 02 - 1pm Flyers @ Bruins" tvg-logo="https://github.ionhl%20%7C%2002%20-%201pm%20flyers%20%40%20bruins.png" group-title="Portal_3",NHL | 02 - 1pm Flyers @ Bruins
 http://localhost/ch/1120140_
-#EXTINF:-1 tvg-id="NHL | 03 - 3:30pm Mammoth @ Oilers" tvg-name="NHL | 03 - 3:30pm Mammoth @ Oilers" tvg-logo="https://github.ionhl%20%7C%2003%20-%203%3A30pm%20mammoth%20%40%20oilers.png" group-title="Portal_3",NHL | 03 - 3:30pm Mammoth @ Oilers
+#EXTINF:-1 tvg-id="NHL | 03 - 5pm Lightning @ Red Wings" tvg-name="NHL | 03 - 5pm Lightning @ Red Wings" tvg-logo="https://github.ionhl%20%7C%2003%20-%205pm%20lightning%20%40%20red%20wings.png" group-title="Portal_3",NHL | 03 - 5pm Lightning @ Red Wings
 http://localhost/ch/1120141_
 #EXTINF:-1 tvg-id="NHL | 04 - 7pm Lightning @ Maple Leafs" tvg-name="NHL | 04 - 7pm Lightning @ Maple Leafs" tvg-logo="https://github.ionhl%20%7C%2004%20-%207pm%20lightning%20%40%20maple%20leafs.png" group-title="Portal_3",NHL | 04 - 7pm Lightning @ Maple Leafs
 http://localhost/ch/1120142_
