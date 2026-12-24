@@ -3649,11 +3649,11 @@ http://localhost/ch/1141607_
 http://localhost/ch/1141606_
 #EXTINF:-1 tvg-id="UFC 05 :" tvg-name="UFC 05 :" tvg-logo="https://github.ioufc%2005%20%3A.png" group-title="Portal_3",UFC 05 :
 http://localhost/ch/1141605_
-#EXTINF:-1 tvg-id="BOXING 01 : Bivol vs. Smith & Soro vs. Liddard" tvg-name="BOXING 01 : Bivol vs. Smith & Soro vs. Liddard" tvg-logo="https://github.ioboxing%2001%20%3A%20bivol%20vs.%20smith%20%26%20soro%20vs.%20liddard.png" group-title="Portal_3",BOXING 01 : Bivol vs. Smith & Soro vs. Liddard
+#EXTINF:-1 tvg-id="BOXING 01 : Paul v Doumbe" tvg-name="BOXING 01 : Paul v Doumbe" tvg-logo="https://github.ioboxing%2001%20%3A%20paul%20v%20doumbe.png" group-title="Portal_3",BOXING 01 : Paul v Doumbe
 http://localhost/ch/1947323_
-#EXTINF:-1 tvg-id="BOXING 02 : Bivol vs. Smith & Soro vs. Liddard" tvg-name="BOXING 02 : Bivol vs. Smith & Soro vs. Liddard" tvg-logo="https://github.ioboxing%2002%20%3A%20bivol%20vs.%20smith%20%26%20soro%20vs.%20liddard.png" group-title="Portal_3",BOXING 02 : Bivol vs. Smith & Soro vs. Liddard
+#EXTINF:-1 tvg-id="BOXING 02 : Paul v Doumbe" tvg-name="BOXING 02 : Paul v Doumbe" tvg-logo="https://github.ioboxing%2002%20%3A%20paul%20v%20doumbe.png" group-title="Portal_3",BOXING 02 : Paul v Doumbe
 http://localhost/ch/1947324_
-#EXTINF:-1 tvg-id="BOXING 03 | Bivol vs. Smith & Soro vs. Liddard" tvg-name="BOXING 03 | Bivol vs. Smith & Soro vs. Liddard" tvg-logo="https://github.ioboxing%2003%20%7C%20bivol%20vs.%20smith%20%26%20soro%20vs.%20liddard.png" group-title="Portal_3",BOXING 03 | Bivol vs. Smith & Soro vs. Liddard
+#EXTINF:-1 tvg-id="BOXING 03 | Paul v Doumbe" tvg-name="BOXING 03 | Paul v Doumbe" tvg-logo="https://github.ioboxing%2003%20%7C%20paul%20v%20doumbe.png" group-title="Portal_3",BOXING 03 | Paul v Doumbe
 http://localhost/ch/1947325_
 #EXTINF:-1 tvg-id="BOXING  04 | Lara v Tszyu" tvg-name="BOXING  04 | Lara v Tszyu" tvg-logo="https://github.ioboxing%20%2004%20%7C%20lara%20v%20tszyu.png" group-title="Portal_3",BOXING  04 | Lara v Tszyu
 http://localhost/ch/1947326_
@@ -12241,7 +12241,7 @@ http://localhost/ch/941582_
 http://localhost/ch/941581_
 #EXTINF:-1 tvg-id="FR\u2503 DAZEN EVENT 10 HD" tvg-name="FR\u2503 DAZEN EVENT 10 HD" tvg-logo="https://github.iofr%5Cu2503%20dazen%20event%2010%20hd.png" group-title="Portal_3",FR\u2503 DAZEN EVENT 10 HD
 http://localhost/ch/941580_
-#EXTINF:-1 tvg-id="D+ FR 01|  Cyclo-cross - coupe du monde - etape 6 - femmes - Gavere - (Belgique) (2026-12-26 12:20:00)" tvg-name="D+ FR 01|  Cyclo-cross - coupe du monde - etape 6 - femmes - Gavere - (Belgique) (2026-12-26 12:20:00)" tvg-logo="https://github.iod%2B%20fr%2001%7C%20%20cyclo-cross%20-%20coupe%20du%20monde%20-%20etape%206%20-%20femmes%20-%20gavere%20-%20%28belgique%29%20%282026-12-26%2012%3A20%3A00%29.png" group-title="Portal_3",D+ FR 01|  Cyclo-cross - coupe du monde - etape 6 - femmes - Gavere - (Belgique) (2026-12-26 12:20:00)
+#EXTINF:-1 tvg-id="D+ FR 01|  Basket - Betclic elite - le Mans vs Cholet (2026-12-27 17:20:00)" tvg-name="D+ FR 01|  Basket - Betclic elite - le Mans vs Cholet (2026-12-27 17:20:00)" tvg-logo="https://github.iod%2B%20fr%2001%7C%20%20basket%20-%20betclic%20elite%20-%20le%20mans%20vs%20cholet%20%282026-12-27%2017%3A20%3A00%29.png" group-title="Portal_3",D+ FR 01|  Basket - Betclic elite - le Mans vs Cholet (2026-12-27 17:20:00)
 http://localhost/ch/1987629_
 #EXTINF:-1 tvg-id="D+ FR 02|  NCAA Swimming & Diving - Georgia Fall Invitational (Diving Prelims) (2026-11-21 16:20:00)" tvg-name="D+ FR 02|  NCAA Swimming & Diving - Georgia Fall Invitational (Diving Prelims) (2026-11-21 16:20:00)" tvg-logo="https://github.iod%2B%20fr%2002%7C%20%20ncaa%20swimming%20%26%20diving%20-%20georgia%20fall%20invitational%20%28diving%20prelims%29%20%282026-11-21%2016%3A20%3A00%29.png" group-title="Portal_3",D+ FR 02|  NCAA Swimming & Diving - Georgia Fall Invitational (Diving Prelims) (2026-11-21 16:20:00)
 http://localhost/ch/1987630_
