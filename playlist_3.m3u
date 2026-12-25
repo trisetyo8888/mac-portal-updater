@@ -20827,9 +20827,9 @@ http://localhost/ch/860862_
 http://localhost/ch/860850_
 #EXTINF:-1 tvg-id="USA\u2503 NFL RED ZONE HD" tvg-name="USA\u2503 NFL RED ZONE HD" tvg-logo="https://github.iousa%5Cu2503%20nfl%20red%20zone%20hd.png" group-title="Portal_3",USA\u2503 NFL RED ZONE HD
 http://localhost/ch/860851_
-#EXTINF:-1 tvg-id="NFL   | 4k - TNF 8:15pm Texans at Eagles" tvg-name="NFL   | 4k - TNF 8:15pm Texans at Eagles" tvg-logo="https://github.ionfl%20%20%20%7C%204k%20-%20tnf%208%3A15pm%20texans%20at%20eagles.png" group-title="Portal_3",NFL   | 4k - TNF 8:15pm Texans at Eagles
+#EXTINF:-1 tvg-id="NFL   | 4k - SNF 8:20pm Jaguars at Cowboys" tvg-name="NFL   | 4k - SNF 8:20pm Jaguars at Cowboys" tvg-logo="https://github.ionfl%20%20%20%7C%204k%20-%20snf%208%3A20pm%20jaguars%20at%20cowboys.png" group-title="Portal_3",NFL   | 4k - SNF 8:20pm Jaguars at Cowboys
 http://localhost/ch/860849_
-#EXTINF:-1 tvg-id="NFL  | 01 - TNF 8:15pm Texans at Eagles" tvg-name="NFL  | 01 - TNF 8:15pm Texans at Eagles" tvg-logo="https://github.ionfl%20%20%7C%2001%20-%20tnf%208%3A15pm%20texans%20at%20eagles.png" group-title="Portal_3",NFL  | 01 - TNF 8:15pm Texans at Eagles
+#EXTINF:-1 tvg-id="NFL  | 01 -" tvg-name="NFL  | 01 -" tvg-logo="https://github.ionfl%20%20%7C%2001%20-.png" group-title="Portal_3",NFL  | 01 -
 http://localhost/ch/860848_
 #EXTINF:-1 tvg-id="NFL  | 02 - 12\/25 1pm Packers at Bears" tvg-name="NFL  | 02 - 12\/25 1pm Packers at Bears" tvg-logo="https://github.ionfl%20%20%7C%2002%20-%2012%5C/25%201pm%20packers%20at%20bears.png" group-title="Portal_3",NFL  | 02 - 12\/25 1pm Packers at Bears
 http://localhost/ch/860847_
@@ -20999,29 +20999,29 @@ http://localhost/ch/1365358_
 http://localhost/ch/1365359_
 #EXTINF:-1 tvg-id="USA\u2503 NBA LEAGUE PASS 15" tvg-name="USA\u2503 NBA LEAGUE PASS 15" tvg-logo="https://github.iousa%5Cu2503%20nba%20league%20pass%2015.png" group-title="Portal_3",USA\u2503 NBA LEAGUE PASS 15
 http://localhost/ch/1365360_
-#EXTINF:-1 tvg-id="Atlanta Hawks vs Detroit Pistons @ Dec 23 7:00 PM :NBA  01" tvg-name="Atlanta Hawks vs Detroit Pistons @ Dec 23 7:00 PM :NBA  01" tvg-logo="https://github.ioatlanta%20hawks%20vs%20detroit%20pistons%20%40%20dec%2023%207%3A00%20pm%20%3Anba%20%2001.png" group-title="Portal_3",Atlanta Hawks vs Detroit Pistons @ Dec 23 7:00 PM :NBA  01
+#EXTINF:-1 tvg-id="New York Knicks vs San Antonio Spurs @ Dec 25 12:00 PM :NBA  01" tvg-name="New York Knicks vs San Antonio Spurs @ Dec 25 12:00 PM :NBA  01" tvg-logo="https://github.ionew%20york%20knicks%20vs%20san%20antonio%20spurs%20%40%20dec%2025%2012%3A00%20pm%20%3Anba%20%2001.png" group-title="Portal_3",New York Knicks vs San Antonio Spurs @ Dec 25 12:00 PM :NBA  01
 http://localhost/ch/1118739_
-#EXTINF:-1 tvg-id="Orlando Magic vs Charlotte Hornets @ Dec 23 7:00 PM :NBA  02" tvg-name="Orlando Magic vs Charlotte Hornets @ Dec 23 7:00 PM :NBA  02" tvg-logo="https://github.ioorlando%20magic%20vs%20charlotte%20hornets%20%40%20dec%2023%207%3A00%20pm%20%3Anba%20%2002.png" group-title="Portal_3",Orlando Magic vs Charlotte Hornets @ Dec 23 7:00 PM :NBA  02
+#EXTINF:-1 tvg-id="Boston Celtics vs Miami Heat @ Dec 25 2:30 PM :NBA  02" tvg-name="Boston Celtics vs Miami Heat @ Dec 25 2:30 PM :NBA  02" tvg-logo="https://github.ioboston%20celtics%20vs%20miami%20heat%20%40%20dec%2025%202%3A30%20pm%20%3Anba%20%2002.png" group-title="Portal_3",Boston Celtics vs Miami Heat @ Dec 25 2:30 PM :NBA  02
 http://localhost/ch/1118740_
-#EXTINF:-1 tvg-id="Washington Wizards vs Cleveland Cavaliers  @ Dec 23 7:00 PM :NBA  03" tvg-name="Washington Wizards vs Cleveland Cavaliers  @ Dec 23 7:00 PM :NBA  03" tvg-logo="https://github.iowashington%20wizards%20vs%20cleveland%20cavaliers%20%20%40%20dec%2023%207%3A00%20pm%20%3Anba%20%2003.png" group-title="Portal_3",Washington Wizards vs Cleveland Cavaliers  @ Dec 23 7:00 PM :NBA  03
+#EXTINF:-1 tvg-id="Los Angeles Lakers vs Philadelphia 76ers @ Dec 25 5:00 PM :NBA  03" tvg-name="Los Angeles Lakers vs Philadelphia 76ers @ Dec 25 5:00 PM :NBA  03" tvg-logo="https://github.iolos%20angeles%20lakers%20vs%20philadelphia%2076ers%20%40%20dec%2025%205%3A00%20pm%20%3Anba%20%2003.png" group-title="Portal_3",Los Angeles Lakers vs Philadelphia 76ers @ Dec 25 5:00 PM :NBA  03
 http://localhost/ch/1118741_
-#EXTINF:-1 tvg-id="Boston Celtics vs Portland Trail Blazers  @ Dec 23 7:30 PM :NBA  04" tvg-name="Boston Celtics vs Portland Trail Blazers  @ Dec 23 7:30 PM :NBA  04" tvg-logo="https://github.ioboston%20celtics%20vs%20portland%20trail%20blazers%20%20%40%20dec%2023%207%3A30%20pm%20%3Anba%20%2004.png" group-title="Portal_3",Boston Celtics vs Portland Trail Blazers  @ Dec 23 7:30 PM :NBA  04
+#EXTINF:-1 tvg-id="Minnesota Timberwolves vs Oklahoma City Thunder @ Dec 25 8:00 PM :NBA  04" tvg-name="Minnesota Timberwolves vs Oklahoma City Thunder @ Dec 25 8:00 PM :NBA  04" tvg-logo="https://github.iominnesota%20timberwolves%20vs%20oklahoma%20city%20thunder%20%40%20dec%2025%208%3A00%20pm%20%3Anba%20%2004.png" group-title="Portal_3",Minnesota Timberwolves vs Oklahoma City Thunder @ Dec 25 8:00 PM :NBA  04
 http://localhost/ch/1118742_
-#EXTINF:-1 tvg-id="Brooklyn Nets vs San Antonio Spurs @ Dec 23 7:30 PM :NBA  05" tvg-name="Brooklyn Nets vs San Antonio Spurs @ Dec 23 7:30 PM :NBA  05" tvg-logo="https://github.iobrooklyn%20nets%20vs%20san%20antonio%20spurs%20%40%20dec%2023%207%3A30%20pm%20%3Anba%20%2005.png" group-title="Portal_3",Brooklyn Nets vs San Antonio Spurs @ Dec 23 7:30 PM :NBA  05
+#EXTINF:-1 tvg-id="Golden State Warriors vs Denver Nuggets @ Dec 25 10:30 PM :NBA  05" tvg-name="Golden State Warriors vs Denver Nuggets @ Dec 25 10:30 PM :NBA  05" tvg-logo="https://github.iogolden%20state%20warriors%20vs%20denver%20nuggets%20%40%20dec%2025%2010%3A30%20pm%20%3Anba%20%2005.png" group-title="Portal_3",Golden State Warriors vs Denver Nuggets @ Dec 25 10:30 PM :NBA  05
 http://localhost/ch/1118743_
-#EXTINF:-1 tvg-id="Miami Heat vs Chicago Bulls @ Dec 23 7:30 PM :NBA  06" tvg-name="Miami Heat vs Chicago Bulls @ Dec 23 7:30 PM :NBA  06" tvg-logo="https://github.iomiami%20heat%20vs%20chicago%20bulls%20%40%20dec%2023%207%3A30%20pm%20%3Anba%20%2006.png" group-title="Portal_3",Miami Heat vs Chicago Bulls @ Dec 23 7:30 PM :NBA  06
+#EXTINF:-1 tvg-id=":NBA  06" tvg-name=":NBA  06" tvg-logo="https://github.io%3Anba%20%2006.png" group-title="Portal_3",:NBA  06
 http://localhost/ch/1118744_
-#EXTINF:-1 tvg-id="New York Knicks vs Utah Jazz @ Dec 23 7:30 PM :NBA  07" tvg-name="New York Knicks vs Utah Jazz @ Dec 23 7:30 PM :NBA  07" tvg-logo="https://github.ionew%20york%20knicks%20vs%20utah%20jazz%20%40%20dec%2023%207%3A30%20pm%20%3Anba%20%2007.png" group-title="Portal_3",New York Knicks vs Utah Jazz @ Dec 23 7:30 PM :NBA  07
+#EXTINF:-1 tvg-id=":NBA  07" tvg-name=":NBA  07" tvg-logo="https://github.io%3Anba%20%2007.png" group-title="Portal_3",:NBA  07
 http://localhost/ch/1118745_
-#EXTINF:-1 tvg-id="Philadelphia 76ers vs Houston Rockets @ Dec 23 7:30 PM :NBA  08" tvg-name="Philadelphia 76ers vs Houston Rockets @ Dec 23 7:30 PM :NBA  08" tvg-logo="https://github.iophiladelphia%2076ers%20vs%20houston%20rockets%20%40%20dec%2023%207%3A30%20pm%20%3Anba%20%2008.png" group-title="Portal_3",Philadelphia 76ers vs Houston Rockets @ Dec 23 7:30 PM :NBA  08
+#EXTINF:-1 tvg-id=":NBA  08" tvg-name=":NBA  08" tvg-logo="https://github.io%3Anba%20%2008.png" group-title="Portal_3",:NBA  08
 http://localhost/ch/1118746_
-#EXTINF:-1 tvg-id="Memphis Grizzlies vs Toronto Raptors @ Dec 23 8:00 PM :NBA  09" tvg-name="Memphis Grizzlies vs Toronto Raptors @ Dec 23 8:00 PM :NBA  09" tvg-logo="https://github.iomemphis%20grizzlies%20vs%20toronto%20raptors%20%40%20dec%2023%208%3A00%20pm%20%3Anba%20%2009.png" group-title="Portal_3",Memphis Grizzlies vs Toronto Raptors @ Dec 23 8:00 PM :NBA  09
+#EXTINF:-1 tvg-id=":NBA  09" tvg-name=":NBA  09" tvg-logo="https://github.io%3Anba%20%2009.png" group-title="Portal_3",:NBA  09
 http://localhost/ch/1118747_
-#EXTINF:-1 tvg-id="Milwaukee Bucks vs Minnesota Timberwolves @ Dec 23 8:00 PM :NBA  10" tvg-name="Milwaukee Bucks vs Minnesota Timberwolves @ Dec 23 8:00 PM :NBA  10" tvg-logo="https://github.iomilwaukee%20bucks%20vs%20minnesota%20timberwolves%20%40%20dec%2023%208%3A00%20pm%20%3Anba%20%2010.png" group-title="Portal_3",Milwaukee Bucks vs Minnesota Timberwolves @ Dec 23 8:00 PM :NBA  10
+#EXTINF:-1 tvg-id=":NBA  10" tvg-name=":NBA  10" tvg-logo="https://github.io%3Anba%20%2010.png" group-title="Portal_3",:NBA  10
 http://localhost/ch/1118748_
-#EXTINF:-1 tvg-id="New Orleans Pelicans vs Oklahoma City Thunder (Pelicans) @ Dec 23 8:00 PM :NBA  11" tvg-name="New Orleans Pelicans vs Oklahoma City Thunder (Pelicans) @ Dec 23 8:00 PM :NBA  11" tvg-logo="https://github.ionew%20orleans%20pelicans%20vs%20oklahoma%20city%20thunder%20%28pelicans%29%20%40%20dec%2023%208%3A00%20pm%20%3Anba%20%2011.png" group-title="Portal_3",New Orleans Pelicans vs Oklahoma City Thunder (Pelicans) @ Dec 23 8:00 PM :NBA  11
+#EXTINF:-1 tvg-id=":NBA  11" tvg-name=":NBA  11" tvg-logo="https://github.io%3Anba%20%2011.png" group-title="Portal_3",:NBA  11
 http://localhost/ch/1118749_
-#EXTINF:-1 tvg-id="Phoenix Suns vs Indiana Pacers @ Dec 23 9:00 PM :NBA  12" tvg-name="Phoenix Suns vs Indiana Pacers @ Dec 23 9:00 PM :NBA  12" tvg-logo="https://github.iophoenix%20suns%20vs%20indiana%20pacers%20%40%20dec%2023%209%3A00%20pm%20%3Anba%20%2012.png" group-title="Portal_3",Phoenix Suns vs Indiana Pacers @ Dec 23 9:00 PM :NBA  12
+#EXTINF:-1 tvg-id=":NBA  12" tvg-name=":NBA  12" tvg-logo="https://github.io%3Anba%20%2012.png" group-title="Portal_3",:NBA  12
 http://localhost/ch/1118750_
 #EXTINF:-1 tvg-id="NBA 13 :" tvg-name="NBA 13 :" tvg-logo="https://github.ionba%2013%20%3A.png" group-title="Portal_3",NBA 13 :
 http://localhost/ch/1118751_
