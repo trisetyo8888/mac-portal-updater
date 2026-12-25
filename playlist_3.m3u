@@ -3569,7 +3569,7 @@ http://localhost/ch/2455419_
 http://localhost/ch/2455418_
 #EXTINF:-1 tvg-id="\u2630\u2630\u2630\u2630 PPV LIVE EVENT\u2503 \u2630\u2630\u2630\u2630" tvg-name="\u2630\u2630\u2630\u2630 PPV LIVE EVENT\u2503 \u2630\u2630\u2630\u2630" tvg-logo="https://github.io%5Cu2630%5Cu2630%5Cu2630%5Cu2630%20ppv%20live%20event%5Cu2503%20%5Cu2630%5Cu2630%5Cu2630%5Cu2630.png" group-title="Portal_3",\u2630\u2630\u2630\u2630 PPV LIVE EVENT\u2503 \u2630\u2630\u2630\u2630
 http://localhost/ch/1141382_
-#EXTINF:-1 tvg-id="LIVE EVENT 01 - 7:30am Paul v Doumbe" tvg-name="LIVE EVENT 01 - 7:30am Paul v Doumbe" tvg-logo="https://github.iolive%20event%2001%20-%207%3A30am%20paul%20v%20doumbe.png" group-title="Portal_3",LIVE EVENT 01 - 7:30am Paul v Doumbe
+#EXTINF:-1 tvg-id="LIVE EVENT 01 - NO EVENT" tvg-name="LIVE EVENT 01 - NO EVENT" tvg-logo="https://github.iolive%20event%2001%20-%20no%20event.png" group-title="Portal_3",LIVE EVENT 01 - NO EVENT
 http://localhost/ch/1141417_
 #EXTINF:-1 tvg-id="LIVE EVENT 02 - NO EVENT" tvg-name="LIVE EVENT 02 - NO EVENT" tvg-logo="https://github.iolive%20event%2002%20-%20no%20event.png" group-title="Portal_3",LIVE EVENT 02 - NO EVENT
 http://localhost/ch/1141416_
